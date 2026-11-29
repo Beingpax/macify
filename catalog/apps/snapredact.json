@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "SnapRedact",
+  "slug": "snapredact",
+  "websiteUrl": "https://www.dofun.app/apps/snapredact/",
+  "tagline": "Review sensitive-text suggestions and cover private details in screenshots on Mac.",
+  "description": "SnapRedact is a Mac image-redaction editor for preparing screenshots before sharing them in support tickets, work messages, or public posts. Open an image from Finder, drag a file into the window, or paste from the clipboard, then review and edit it on a zoomable canvas.\n\n## Features\n\n- On-device sensitive-text detection suggests regions such as email addresses, phone numbers, names, addresses, and reference numbers. Review the suggestions before applying them.\n- Box and Brush tools add manual covers. Select lets you move, resize, or remove a region; Undo and Redo support revisions.\n- Solid cover, pixelation, and blur are available. The developer recommends solid covers for sensitive text.\n- With Pro, save a flattened PNG or copy the edited result to the clipboard.\n\n## Where it fits\n\nThe app is useful when a screenshot should keep an error message or other relevant information visible while covering unrelated private details. Detection can miss information, so review the whole image and reopen the exported copy before sharing. The original image is a separate file; editing does not remove it or copies already shared elsewhere.\n\n## Privacy and requirements\n\nThe current Mac App Store listing requires macOS 14.0 or later. According to the developer, text recognition and image editing run on the Mac without uploading images for processing, and no SnapRedact account is required. Exported or copied images are handled by the destination or apps you choose to share them with. The developer's privacy page describes selected-file and clipboard access.\n\n## Pricing\n\nThe app is free to download and try in the editor. Saving or copying redacted images on Mac requires Pro. Annual is an auto-renewing subscription; Lifetime is a separate one-time purchase. Local prices and any introductory-offer eligibility are shown before purchase. Existing Pro purchasers can use Restore Purchases with the same Apple Account. This submission covers the Mac App Store edition.",
+  "pricingType": "freemium",
+  "billingType": "subscription",
+  "pricingDetails": "Free download and editor preview; Mac saving/copying requires Pro. Annual auto-renews; Lifetime is a separate one-time purchase. Check local prices and any introductory-offer eligibility in the App Store.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "screenshots",
+    "security"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/88/73/38/88733805-6181-79d0-4ba1-6585fd34be9a/Placeholder.mill/400x400Icon.ApSmac01-75.jpg",
+      "altText": "Official SnapRedact Mac application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/bf/c7/94bfc780-5d50-50d0-c2ac-8617297cdafe/SnapRedact-02.png/1286x804bb.webp",
+      "altText": "Official Mac App Store image showing solid covers over private fields in fictional sample data; export requires Pro"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b2/37/7c/b2377c87-b611-fa7f-2e30-6a0d40825e09/SnapRedact-01.png/1286x804bb.webp",
+        "altText": "Official Mac App Store image showing sensitive-text suggestions on fictional sample data before applying covers"
+      }
+    ]
+  }
+}
