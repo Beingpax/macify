@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "AUTOMATER.ai",
+  "slug": "automater-ai",
+  "websiteUrl": "https://automater.ai/",
+  "tagline": "A tray helper for every AI coding tool: sessions, alerts and usage in one place.",
+  "description": "AUTOMATER.ai is a small menu bar and tray app that sits beside your editor and terminals and keeps track of the AI coding agents you run. It reads the session files your AI tools already write and puts them into one searchable library on your Mac.\n\nInstead of hunting through terminal tabs and desktop apps, you get one panel that shows which agents are working, flags the ones waiting on you, and tracks usage across 9 providers.\n\n## Features\n\n- Session library: according to the developer, it covers 41 tools in 45 formats, including Claude Code, Codex, Cursor, Antigravity, Grok, Kimi and Muse Code.\n- Search across past agent sessions from one place.\n- Alerts for agents that are waiting on your input.\n- Usage across 9 providers shown in one panel.\n\n## Where it fits\n\nIt suits people who run several AI coding agents at once and want one place to see what each one is doing. It does not replace the agents themselves; it reads what they already write.\n\n## Privacy and requirements\n\nThe developer states that the free version can be used without an account. Its privacy policy says usage statistics can be turned off in the app settings or with the DO_NOT_TRACK=1 environment variable. The Mac build requires a Mac with Apple silicon; Windows and Linux builds are also available.\n\n## Pricing\n\nFreemium. The free version needs no account. AUTOMATER PRO adds more features for $50 per year.",
+  "pricingType": "freemium",
+  "billingType": "subscription",
+  "pricingDetails": "Free version with no account required; PRO is $50 per year.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "ai",
+    "productivity",
+    "menu-bar-utilities"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://automater.ai/media/kit/automater-icon-512.png",
+      "altText": "AUTOMATER.ai application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://automater.ai/media/kit/automater-cover-1200x630.png",
+      "altText": "AUTOMATER.ai tray panel overview"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://automater.ai/media/kit/automater-screenshot-live-activity-1200x800.png",
+        "altText": "AUTOMATER.ai showing live activity of running AI coding agents"
+      },
+      {
+        "sourceUrl": "https://automater.ai/media/kit/automater-screenshot-usage-1200x800.png",
+        "altText": "AUTOMATER.ai showing usage across AI providers"
+      }
+    ]
+  }
+}
