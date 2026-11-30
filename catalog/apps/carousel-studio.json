@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Carousel Studio",
+  "slug": "carousel-studio",
+  "websiteUrl": "https://carousel-studio.richexplorer.com/",
+  "tagline": "Turns a topic into a researched, on-brand Instagram carousel and a matching 9:16 reel, generated on your Mac with your own AI key.",
+  "description": "Carousel Studio is a desktop app for people who publish Instagram and LinkedIn carousels regularly. You type a topic, or pick a viral-news or fun-fact prompt, and it researches the subject, writes slide copy and lays out a set of square slides in your brand style.\n\nEach run produces 3 to 8 PNG slides, a 9:16 MP4 reel version, an SEO caption with hashtags and per-slide alt text. Brand projects store a voice, colours, font and handle so every carousel matches. Slides can be edited before export.\n\n## Features\n\n- Topic-to-carousel generation with live web research through the user's AI key.\n- Real source photos, Pexels stock, or AI images via Gemini, OpenRouter or Higgsfield.\n- Animated MP4 charts and a headline-style reel alongside the slides.\n- Captions with hashtags and per-slide alt text, ready to paste.\n- Export as PNG, MP4 or ZIP, or send to Buffer or Blotato for scheduling.\n\n## Where it fits\n\nIt suits founders, social media managers and small agencies who want a carousel draft in minutes rather than designing each slide by hand. It is narrower than a general design tool: layouts follow its templates and themes rather than a free canvas.\n\n## Privacy and requirements\n\nAccording to the developer, generation runs on the user's computer with their own Gemini or OpenRouter key, with no account and no content database on their servers; only anonymous crash reports and opt-out usage statistics are sent. The licence verifies offline. An AI provider key is required (the developer notes that Gemini's free tier covers everyday use). Available for macOS and Windows.\n\n## Pricing\n\nA one-time purchase: $19 for the first 100 customers (listed regular price $49), with a full-featured 7-day free trial.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "One-time $19 launch price for the first 100 customers (regular $49); 7-day free trial. Requires your own AI key.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "design-prototyping",
+    "ai"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://carousel-studio.richexplorer.com/icon.png",
+      "altText": "Carousel Studio application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://carousel-studio.richexplorer.com/og.png",
+      "altText": "Carousel Studio generating an Instagram carousel and reel"
+    },
+    "screenshots": []
+  }
+}
