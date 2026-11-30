@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Indexa",
+  "slug": "indexa",
+  "websiteUrl": "https://indexa.richexplorer.com/",
+  "tagline": "A menu bar app that submits new and updated sitemap pages to Google's Indexing API and to Bing and others via IndexNow.",
+  "description": "Indexa is a desktop app for site owners who want search engines to hear about new and changed pages without clicking through Search Console. You point it at a sitemap and it submits URLs on a daily schedule from the menu bar.\n\nIt watches the sitemap's lastmod values, so edited pages are re-submitted as well as new ones. Google submissions go through the Google Indexing API using the user's own Google account and its 200-per-day quota, which Indexa tracks. Bing, Yandex, Naver, Seznam and Yep are notified through IndexNow, which needs only a key file on the site rather than an account.\n\n## Features\n\n- Daily autopilot that syncs the sitemap and submits pages within each engine's quota, with the window closed.\n- Nested and gzipped sitemaps are discovered.\n- Updated pages are re-submitted when their lastmod changes.\n- The daily Google quota can be split across several sites, evenly or manually.\n- A local history logs every submission; failures are retried, then flagged.\n\n## Where it fits\n\nIndexa suits bloggers, small agencies and developers who publish often and want a hands-off alternative to manual URL inspection requests or a monthly indexing SaaS. Submitting a URL tells an engine the page exists; it does not guarantee the page will be indexed or ranked. Google officially scopes its Indexing API to certain page types, so results for other pages can vary.\n\n## Privacy and requirements\n\nAccording to the developer, the app talks directly to Google and IndexNow with the user's own credentials, keeps OAuth tokens in the OS keychain and stores history in a local database, with no relay server. It sends anonymous crash reports and optional usage analytics that can be turned off in Settings. A Google account with a one-time guided setup is required for Google submissions. Available for macOS and Windows.\n\n## Pricing\n\nA one-time purchase: a $19 launch price (listed regular price $49) for a lifetime licence for one computer, with free 1.x updates. A 7-day free trial needs no card.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "One-time $19 launch price (regular $49) for one computer; 7-day free trial without a card.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "developer-tools",
+    "menu-bar-utilities",
+    "automation"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://indexa.richexplorer.com/icon.png",
+      "altText": "Indexa application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://indexa.richexplorer.com/og.png",
+      "altText": "Indexa submitting sitemap pages to Google and IndexNow engines"
+    },
+    "screenshots": []
+  }
+}
