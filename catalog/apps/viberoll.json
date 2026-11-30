@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "VibeRoll",
+  "slug": "viberoll",
+  "websiteUrl": "https://viberoll.richexplorer.com/",
+  "tagline": "Edits a raw talking-head clip into a vertical reel with word-synced captions, b-roll and effects, processed on your Mac.",
+  "description": "VibeRoll is a desktop video editor for one job: turning a raw talking-head recording into a finished 9:16 reel for Instagram, TikTok or YouTube Shorts.\n\nYou drop in a clip and VibeRoll cuts dead air, adds word-synced karaoke-style captions, places b-roll (stock footage, AI images or motion graphics), zoom-ins and sound effects, and corrects lighting. Before anything renders, it shows every b-roll pick with ranked alternatives so you can swap any of them.\n\n## Features\n\n- Automatic silence removal and word-synced captions.\n- B-roll suggestions for each moment, with alternates you approve.\n- 15 themes that restyle captions, colours and motion in one click.\n- Zoom-ins, whoosh sounds and lighting fixes applied automatically.\n- Unlimited reels with no credits.\n\n## Where it fits\n\nIt suits solo creators, coaches and small businesses who film themselves but do not want to spend hours in a timeline editor. It is not a general-purpose editor: it is built around single-speaker, talking-head footage and vertical output.\n\n## Privacy and requirements\n\nAccording to the developer, everything runs on the user's computer and footage is never uploaded. It works without any accounts or API keys; optional keys for Pexels or Pixabay stock and AI planning can be added. Separate installers are offered for Apple Silicon and Intel Macs, and a Windows 10/11 version is also available.\n\n## Pricing\n\nA one-time $29 launch price with unlimited reels. A 7-day free trial with everything unlocked needs only an email address, no card.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "One-time $29 launch price, unlimited reels; 7-day free trial with email only, no card.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "video-editing",
+    "ai"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://viberoll.richexplorer.com/icon.png",
+      "altText": "VibeRoll application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://viberoll.richexplorer.com/og.png",
+      "altText": "VibeRoll turning a raw clip into a captioned vertical reel"
+    },
+    "screenshots": []
+  }
+}
