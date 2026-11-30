@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Audra",
+  "slug": "audra",
+  "websiteUrl": "https://audra.richexplorer.com/",
+  "tagline": "A desktop site auditor that checks whether pages can be read and cited by AI answer engines, plus SEO, speed and accessibility.",
+  "description": "Audra is a desktop audit app for SEO consultants, content marketers and agencies. You enter a URL, it crawls the site and returns one scored report per audit, with fixes ranked by severity.\n\nIts distinguishing layer is answer engine optimisation (AEO): whether ChatGPT, Perplexity, Claude and Gemini can reach and quote a page. It then merges that with classic site-audit checks powered by Google Lighthouse and axe-core, so one run covers AI visibility, SEO, performance, accessibility, best practices and links.\n\n## Features\n\n- AI crawler access in robots.txt for nine user agents, including GPTBot, ClaudeBot, PerplexityBot, Google-Extended and Applebot-Extended.\n- llms.txt and llms-full.txt presence and validity.\n- Answer-focused checks: FAQ, Article and Organization JSON-LD, answer-first opening sentences, freshness dates and internal link authority.\n- 30+ SEO checks, 45+ performance checks (Core Web Vitals), 100+ axe-core accessibility rules and 20+ best-practice checks.\n- Every link followed, with broken links and redirect chains reported.\n- HTML and PDF reports saved per project on disk.\n\n## Where it fits\n\nAudra suits people who audit many sites and want AEO checks alongside a familiar technical audit, without a per-site or credit-based SaaS. It measures whether pages are readable and quotable by AI engines; it cannot guarantee that an engine will cite them.\n\n## Privacy and requirements\n\nAccording to the developer, audits run locally by driving the user's own Chrome, nothing is uploaded and there is no cloud sync; reports stay in the user's Documents folder. Google Chrome is required. Available for macOS and Windows.\n\n## Pricing\n\nA one-time $19 purchase with unlimited audits and no monthly fee. A free 7-day trial is available.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "One-time $19 purchase with unlimited audits; free 7-day trial.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "developer-tools",
+    "productivity"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://audra.richexplorer.com/icon.png",
+      "altText": "Audra application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://audra.richexplorer.com/og.png",
+      "altText": "Audra audit report scoring AEO, SEO, performance and accessibility"
+    },
+    "screenshots": []
+  }
+}
