@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "Sound Contour",
+  "slug": "sound-contour",
+  "websiteUrl": "https://novafieldstudio.com/soundcontour/",
+  "tagline": "A system-wide equalizer for the Mac that shapes everything you hear without installing an audio driver.",
+  "description": "Sound Contour is a system-wide equalizer for macOS. It changes the sound of everything the Mac plays, music, video and everything else, using Apple's built-in system audio capture instead of a virtual audio driver.\n\nBecause there is no driver to install, there is nothing to reinstall or repair after a macOS update. Adjustments are made with a 10-band graphic EQ, a parametric EQ, or simple bass and treble controls, and a built-in limiter keeps boosts from clipping.\n\n## Features\n\n- 10-band graphic EQ, a parametric EQ, and simple bass and treble controls.\n- 42 presets, including 24 headphone corrections, and mixing of two presets.\n- A different preset for each pair of headphones, switched automatically when the output changes.\n- Two apps at once, each with its own sound.\n- A built-in limiter so boosted sound stays clean.\n- Menu bar shortcuts for On/Off, Bypass and presets.\n- iPhone and iPad remote and preset editor, included with the purchase, connected over the local network.\n\n## Where it fits\n\nSound Contour suits people who want better sound from headphones or Mac speakers without the setup and maintenance of driver-based equalizers such as eqMac or Boom 3D. It focuses on equalization and sound shaping rather than audio recording or routing.\n\n## Privacy and requirements\n\nAccording to the developer, Sound Contour collects no data, has no account, and syncs presets directly between Mac and iPhone over the local network with no cloud service. It needs macOS 14.4 or later and asks for the system audio capture permission on first launch.\n\n## Pricing\n\nSound Contour is a one-time purchase on the Mac App Store: a 7-day free trial with no credit card, then $9.99 once to unlock the full version, with no subscription.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "7-day free trial, then a one-time $9.99 in-app purchase on the Mac App Store. No subscription.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "customization",
+    "menu-bar-utilities"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://novafieldstudio.com/soundcontour/images/icon.png",
+      "altText": "Sound Contour application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://novafieldstudio.com/soundcontour/images/mac-1-better-sound.webp",
+      "altText": "Sound Contour main window with the equalizer on a Mac"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://novafieldstudio.com/soundcontour/images/mac-2-without-clipping.webp",
+        "altText": "Sound Contour limiter keeping boosts from clipping"
+      },
+      {
+        "sourceUrl": "https://novafieldstudio.com/soundcontour/images/mac-3-presets.webp",
+        "altText": "Sound Contour presets, including headphone corrections"
+      },
+      {
+        "sourceUrl": "https://novafieldstudio.com/soundcontour/images/mac-4-every-headphone.webp",
+        "altText": "Sound Contour with a different preset for each pair of headphones"
+      },
+      {
+        "sourceUrl": "https://novafieldstudio.com/soundcontour/images/mac-5-two-apps.webp",
+        "altText": "Sound Contour giving two apps two different sounds"
+      },
+      {
+        "sourceUrl": "https://novafieldstudio.com/soundcontour/images/mac-6-parametric.webp",
+        "altText": "Sound Contour parametric EQ"
+      }
+    ]
+  }
+}
