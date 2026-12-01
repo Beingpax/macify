@@ -1,0 +1,37 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "AutoZoom",
+  "slug": "autozoom",
+  "websiteUrl": "https://autozoom.app/",
+  "tagline": "Screen recorder that zooms in on every click automatically, then adds motion blur and AI captions.",
+  "description": "AutoZoom is a screen recorder for macOS and Windows built for product demos, tutorials, SaaS walkthroughs, courses and social clips. It follows the cursor and zooms in on every click and keystroke with smooth easing, then adds speed-aware motion blur and AI captions automatically, so a recording is close to finished without keyframes or a timeline.\n\n## Features\n\n- Automatic zoom with smooth cursor follow on every click and keystroke.\n- Speed-aware motion blur and click effects.\n- AI captions transcribed on the device; edit the video by editing the transcript.\n- AI voiceover using ElevenLabs, OpenAI or Cartesia.\n- Camera layouts: bubble, split screen, full-screen camera, cutout or screen only.\n- 3D perspective and tilt effects, wallpapers and gradient backgrounds, keystroke display, self-drawing annotations and blur for sensitive text.\n- Noise removal, filler-word removal and background music with automatic ducking.\n- Screen, window and region capture, plus iOS Simulator recording.\n- Export up to 4K at 60fps as MP4, HEVC, WebM or GIF, cropped to 16:9, 1:1 or 9:16, with brand presets.\n\n## Where it fits\n\nAutoZoom suits makers and teams who want polished screen videos quickly and on both Mac and Windows. It is not a full non-linear video editor for complex multi-track productions.\n\n## Requirements\n\nmacOS 10.15 or later (Windows 10/11 is also supported). A license is required to use the app.\n\n## Pricing\n\nAutoZoom is paid only: $7.99/month, or a $69 one-time lifetime license for up to 3 devices. Every plan includes all features, unlimited 4K exports, no watermarks, a commercial license and future updates.",
+  "pricingType": "paid",
+  "billingType": "subscription",
+  "pricingDetails": "$7.99/month or $69 one-time lifetime license (up to 3 devices)",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "screen-recording",
+    "video-editing"
+  ],
+  "relatedAppSlugs": [
+    "screen-studio",
+    "screenkite",
+    "cleanshot-x",
+    "keyscreen"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://autozoom.app/icon.png",
+      "altText": "AutoZoom application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://autozoom.app/assets/thumbs/autozoom.jpg",
+      "altText": "AutoZoom application preview"
+    },
+    "screenshots": []
+  }
+}
