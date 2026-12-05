@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "NameSense",
+  "slug": "namesense",
+  "websiteUrl": "https://namesense.app/en",
+  "tagline": "Batch rename files on Mac with reusable rules, previews, and optional AI naming.",
+  "description": "NameSense is a Mac batch-renamer for documents, photos, and other files. You set a naming rule once, preview the new names, and confirm the batch before any file is changed.\n\nDates, counters, and file details can be applied locally, without an account. When a name should come from a document’s contents or from what a photo shows, you can connect an AI service you choose, or use Direct cloud naming where it is available.\n\n## Features\n\n- Combine dates, counters, and file details into reusable rules, then preview the whole batch before renaming.\n- Optionally name documents from their content and photos from what they show, using a personal AI service or Direct cloud naming where available.\n- Review proposed names, resolve duplicate or invalid names, then confirm the rename.\n- Undo eligible renames from history, unless the files were later moved or renamed in another app.\n- Start free with up to 3 files per generation batch; Pro unlocks larger batches and custom AI instructions.\n\n## Where it fits\n\nNameSense fits people who regularly rename invoices, scans, meeting notes, or photo libraries and want consistent names without editing files one by one. It is less suitable if you only need a single-file rename in Finder, or if you want a fully automatic rename with no preview step.\n\n## Privacy and requirements\n\nThe official site says local rules run on the Mac. Personal AI services receive only the content you approve. With Direct cloud naming, extracted text or necessary previews pass through NameSense to the listed processors. No NameSense account is required for everyday use. NameSense requires macOS 13 or later and runs on Apple silicon and Intel.\n\n## Pricing\n\nThe Direct edition is free for up to 3 files per generation batch. Pro is a one-time purchase, not a subscription; the official pricing page tells users to check the current price in the Direct app or at checkout. The Mac App Store edition is priced separately. Pro does not include AI credits; personal hosted services are billed by the provider.",
+  "pricingType": "freemium",
+  "billingType": "one_time",
+  "pricingDetails": "Free for up to 3 files per batch; Pro is a one-time Direct-edition purchase (check the current price in the app or at checkout). Mac App Store edition priced separately.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "file-management",
+    "productivity"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://namesense.app/images/icon-256.png",
+      "altText": "NameSense application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://namesense.app/images/workspace-en.webp",
+      "altText": "NameSense workspace showing a date-prefix rename preview"
+    },
+    "screenshots": []
+  }
+}
