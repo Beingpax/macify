@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "PINote",
+  "slug": "pinote",
+  "websiteUrl": "https://pinote.top/",
+  "tagline": "Keep floating notes beside your work on Mac, then collapse them into a small icon.",
+  "description": "PINote is a floating notes app for Mac. Open it from the menu bar or a keyboard shortcut, write beside the window you are already using, then collapse the note into a small icon and bring it back later.\n\nIt is meant for short notes, checklists, and reference text that need to stay close to other work, without opening a full notebook or creating a PINote account.\n\n## Features\n\n- Open notes from the menu bar or a customizable shortcut (the default documented shortcut is ⌥⌘N). PINote is a menu bar app and does not appear in the Dock.\n- Keep a note above other windows, move and resize it, and collapse it to a floating icon. Automatic collapse when the app loses focus is optional.\n- Use Markdown or the slash menu for headings, tasks, tables, code, and equations. Paste or drop images and files into a note, and preview PDFs, audio, and video in the app.\n- Search notes by title, text, or attachment name, and find or replace text inside the current note.\n- Copy a whole note as Markdown or plain text. Import and export Markdown, including attachments.\n- Pro adds unlimited notes and two-way sync with a local Markdown folder you choose, including attachments. PINote does not provide its own cross-device cloud sync service.\n\n## Where it fits\n\nPINote fits people who want a small, always-available note beside a browser, document, or design tool. It is closer to SideNotes and Antinote than to a full knowledge base. It does not currently offer a native iPhone or iPad app, shared team editing, or meeting transcription.\n\n## Privacy and requirements\n\nThe official site says notes and attachments are stored on the Mac. Everyday writing, search, and saved attachments work offline and do not require a PINote account. Downloading the app, starting the Pro trial, purchasing Pro, or restoring a purchase uses App Store services. If you point Pro folder sync at a folder managed by a cloud drive, that service handles any transfer between devices. PINote requires macOS 14 or later.\n\n## Pricing\n\nThe free version has no time limit and keeps up to 9 notes, excluding Trash, with editing, attachments, search, export, and backups included. Pro is a one-time in-app purchase for unlimited notes and local folder sync, with Family Sharing. The official site and compare page tell users to check the current price in Settings → PINote Pro. A 14-day Pro trial is available once per Apple Account, with no payment or automatic renewal.",
+  "pricingType": "freemium",
+  "billingType": "one_time",
+  "pricingDetails": "Free for up to 9 notes; Pro is a one-time in-app purchase for unlimited notes and folder sync, with a 14-day trial. Check the current price in Settings → PINote Pro.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "notes-writing",
+    "menu-bar-utilities"
+  ],
+  "relatedAppSlugs": [
+    "sidenotes",
+    "antinote"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://pinote.top/images/pinote-icon.png",
+      "altText": "PINote application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://pinote.top/images/home/focus-en-1480.webp",
+      "altText": "PINote note window in dark appearance with the note list closed"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://pinote.top/images/pinote-attachments-en-1440.webp",
+        "altText": "PINote note with headings, a list, a PDF, and a reference image"
+      },
+      {
+        "sourceUrl": "https://pinote.top/images/social-window-en.jpg",
+        "altText": "PINote floating note window beside other work on a Mac"
+      }
+    ]
+  }
+}
