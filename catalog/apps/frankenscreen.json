@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "FrankenScreen",
+  "slug": "frankenscreen",
+  "websiteUrl": "https://frankenscreen.com/",
+  "tagline": "Use a compatible iMac as an extended second display for your Mac over Thunderbolt or Wi-Fi.",
+  "description": "FrankenScreen is a macOS app from Blue Monster Graphics that uses a compatible older Intel iMac as an extended display for another Mac. Regular FrankenScreen connects one main Mac and one extra-screen Mac. Install the same app on both computers, choose their roles, pair them and drag windows between the two desktops.\n\n## Features\n\n- Extend the main Mac's desktop onto the extra Mac so each screen can show different windows.\n- Connect over a supported Thunderbolt/USB4 cable or Wi-Fi.\n- Use native 5K resolution, up to 5120 × 2880, on compatible Retina iMac hardware.\n- Adjust picture quality and the extra screen's brightness from the main Mac.\n- Pair the Macs using a six-digit code and keep display traffic encrypted between them.\n\n## Where it fits\n\nThe app is intended for people who already have a compatible iMac and want more room for documents, tools, timelines or references. It also supports a tested wireless receiver configuration using a Mid-2014 15-inch Retina MacBook Pro.\n\nBoth Macs must be running the app. The connection streams a desktop between computers; picture quality and responsiveness depend on the hardware, selected quality and network or cable connection. Test the trial on the intended Macs before purchasing.\n\n## Privacy and requirements\n\nAccording to the developer's privacy policy, screen content travels directly between the Macs, encrypted, without passing through FrankenScreen servers. No account is required for display use. The app has no analytics or ads, but update and license-status checks contact frankenscreen.com and expose the request's IP address to the server. The main Mac needs macOS Screen Recording permission.\n\nThe main Mac requires macOS Ventura 13 or later. Supported extra screens include selected 2017, 2019 and 2020 Intel iMac models running Ventura or later. The tested Mid-2014 15-inch Retina MacBook Pro receiver uses Wi-Fi on Catalina 10.15.7. Consult the official compatibility guide for individual models and connection requirements.\n\n## Pricing\n\nA personal license costs $19 USD once. The full trial lasts seven days and does not require a payment card. There is no subscription.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "$19 USD once for a personal license; seven-day free trial with no payment card required.",
+  "sourceType": "closed_source",
+  "youtubeUrl": "https://www.youtube.com/watch?v=6eiuGZHzJeU",
+  "categories": [
+    "display-management",
+    "productivity"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://frankenscreen.com/assets/frankenscreen-app-icon.png",
+      "altText": "FrankenScreen's detailed iMac mascot application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://frankenscreen.com/assets/screenshots/frankenscreen-desk-20261206.png",
+      "altText": "FrankenScreen Your desk window with an extended iMac display, picture-quality controls and brightness slider"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://frankenscreen.com/assets/screenshots/frankenscreen-setup-20261206.png",
+        "altText": "FrankenScreen setup interface for connecting the main Mac and an extra screen"
+      },
+      {
+        "sourceUrl": "https://frankenscreen.com/assets/screenshots/frankenscreen-controls-20261206.png",
+        "altText": "FrankenScreen quick controls for the connected extra display"
+      }
+    ]
+  }
+}
