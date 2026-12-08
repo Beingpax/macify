@@ -1,0 +1,28 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "NotchNook Pro",
+  "slug": "notchnook-pro",
+  "websiteUrl": "https://notchnook.pro/",
+  "tagline": "A workspace for music, files, tasks and coding agents in the Mac notch.",
+  "description": "NotchNook Pro turns the area beneath the Mac camera into a workspace. It works on Apple silicon Macs with or without a physical notch.\n\n## Features\n\n- Follow Claude Code and Codex sessions and respond from the notch.\n- Keep files within reach with Tray and Pocket, or find earlier clips in searchable clipboard history.\n- Use music controls with lyrics, calendar, notes, timers and tasks in customizable workspaces.\n- Read scripts with a voice-following teleprompter or open the integrated terminal.\n\n## Where it fits\n\nFor Mac users who want to keep several small tasks within reach while working in another app.\n\n## Requirements\n\nRequires an Apple silicon Mac and macOS 14.6 or later. See the developer’s site for download and support.\n\n## Pricing\n\nA 48-hour trial is available without a card. The developer offers a lifetime purchase and a monthly subscription. Current prices are on the developer’s website.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "48-hour trial without a card. Lifetime purchase or monthly subscription available.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "productivity"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://notchnook.pro/press/notchnook-pro-icon-1024.png",
+      "altText": "NotchNook Pro app icon"
+    },
+    "preview": {
+      "sourceUrl": "https://notchnook.pro/press/stills/notchnook-pro-the-nook-1920x1080.jpg",
+      "altText": "The expanded NotchNook Pro workspace on macOS"
+    },
+    "screenshots": []
+  }
+}
