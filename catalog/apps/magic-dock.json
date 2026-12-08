@@ -1,0 +1,26 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "Magic Dock",
+  "slug": "magic-dock",
+  "websiteUrl": "https://magicdock.app/",
+  "tagline": "A customizable Mac Dock with live widgets and separate workspaces.",
+  "description": "Magic Dock replaces the macOS Dock with a panel that keeps apps, folders, links, and live widgets together. It is developed by lo.cafe.\n\n## Features\n\n- Organize apps, folders, links and widgets in separate workspaces.\n- Add music controls with synced lyrics, calendar, world clocks, weather, a file shelf or system stats.\n- Customize the Dock with themes and switch between workspaces with shortcuts.\n\n## Where it fits\n\nFor Mac users who want the Dock to surface frequently used apps and information in one place.\n\n## Requirements\n\nRequires macOS 14.5 or later. The developer documents support for Apple silicon and Intel, and an internet connection is needed to start the trial or activate a license. Accessibility permission enables Dock replacement and opening apps. Other permissions depend on the widgets used.\n\n## Pricing\n\nA 48-hour trial includes the widgets and themes without requiring a card. The developer offers a lifetime purchase and a monthly subscription, each for up to two Macs.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "48-hour trial without a card. Lifetime purchase or monthly subscription, up to two Macs.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": ["productivity"],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://magicdock.app/img/magicdock-512.png",
+      "altText": "Magic Dock app icon"
+    },
+    "preview": {
+      "sourceUrl": "https://magicdock.app/video/magicdock-launch.jpg",
+      "altText": "Magic Dock launch preview showing the Dock and its widgets"
+    },
+    "screenshots": []
+  }
+}
