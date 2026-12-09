@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Meldom",
+  "slug": "meldom",
+  "websiteUrl": "https://meldom.com/",
+  "tagline": "Your AI coding agents, working as one team.",
+  "description": "Meldom is the command center for AI coding agents. It runs several agents side by side, each in its own isolated workspace, so they build in parallel without stepping on each other's work.\n\nInstead of juggling a row of terminal windows, you hand off the work, follow every agent from one window, and review each change before it ships.\n\n## Features\n\n- Run several coding agents in parallel on different parts of a project.\n- Give every agent its own isolated copy of the project, so changes never collide.\n- Review every change in a clean diff and merge only what you approve.\n- Step away while agents keep working, and follow along or answer them from your phone.\n- Drive agents on your Mac, your other computers and your own servers from one window.\n- Works with the coding agents you already use, on your own subscriptions, with no markup.\n\n## Where it fits\n\nMeldom is for developers and small teams who already work with AI coding agents and want them to deliver like a team. It does not replace your agent or editor; it coordinates the agents you already pay for.\n\n## Privacy and requirements\n\nMeldom is a native desktop app that keeps your projects on your own machines; agents run on your own accounts. It requires macOS 13 or later and is also available for Windows.\n\n## Pricing\n\nA one-time purchase with no subscription, currently $99 at launch (regular price $199), with 14-day refunds.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "One-time purchase, $99 launch price (regular $199)",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "developer-tools",
+    "ai"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://meldom.com/apple-touch-icon.png",
+      "altText": "Meldom application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://meldom.com/demo-poster.png",
+      "altText": "Meldom running several coding agents in one window"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://meldom.com/screenshots/claude-ship-dark.webp",
+        "altText": "Meldom reviewing an agent's change before shipping it"
+      },
+      {
+        "sourceUrl": "https://meldom.com/screenshots/codex-ship-dark.webp",
+        "altText": "Meldom shipping a change made by a coding agent"
+      }
+    ]
+  }
+}
