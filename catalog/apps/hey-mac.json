@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Hey Mac",
+  "slug": "hey-mac",
+  "websiteUrl": "https://heymacapp.com/",
+  "tagline": "Unlock your Mac and protect apps with on-device face recognition.",
+  "description": "Hey Mac is a free, open-source macOS utility for unlocking an Apple silicon Mac with facial recognition and protecting selected apps. It uses the Mac's built-in camera; after a face match, Hey Mac enters the saved Mac login password to unlock the Lock Screen. App Lock covers selected applications and asks for verification when you open them.\n\n## Features\n- Enable Lock Screen unlock, App Lock, or both.\n- Protect selected apps with face recognition, Touch ID on compatible Macs, or your Mac password.\n- Set protected apps to relock on launch, after 5 to 15 minutes, or when you switch away.\n- Blur the full display or only the protected app window.\n- Choose an animated or minimal face-scan style.\n\n## Who it is for\nHey Mac is for Apple silicon Mac users who want a quicker way to unlock the Lock Screen or add an extra verification step before opening selected apps. It works on MacBooks with or without a notch.\n\n## Privacy and requirements\nHey Mac says face recognition runs locally with Core ML and stores an encrypted face embedding in macOS Keychain. It does not save face photos or send face data to a developer server. The app uses a regular webcam and a liveness check, not the depth sensor used by iPhone Face ID; the developer describes it as a convenience feature and recommends keeping a strong Mac password. The published privacy policy does not specify how the saved login password is stored. Hey Mac requires Apple silicon, macOS 14 or later, and camera access. The current release is not notarized by Apple, so macOS displays a warning on first launch.\n\n## Pricing\nHey Mac is free and MIT-licensed. Download it from GitHub Releases or install it with Homebrew.",
+  "pricingType": "free",
+  "billingType": null,
+  "pricingDetails": "Free; MIT-licensed open-source app.",
+  "sourceType": "open_source",
+  "youtubeUrl": null,
+  "categories": [
+    "security",
+    "productivity"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://heymacapp.com/icon-224.webp",
+      "altText": "Hey Mac app icon"
+    },
+    "preview": {
+      "sourceUrl": "https://heymacapp.com/og-v2.jpg",
+      "altText": "Hey Mac preview showing face unlock for Mac and app protection"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://heymacapp.com/media/applock.webp",
+        "altText": "Hey Mac App Lock asking for face recognition before opening WhatsApp"
+      },
+      {
+        "sourceUrl": "https://heymacapp.com/media/style-original.jpg",
+        "altText": "Hey Mac face recognition animation displayed in the MacBook notch"
+      }
+    ]
+  }
+}
