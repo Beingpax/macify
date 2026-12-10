@@ -1,0 +1,28 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "Work Address TimeTracker",
+  "slug": "work-address-timetracker",
+  "websiteUrl": "https://address.work/en/download/",
+  "tagline": "Track time on client projects from your Mac menu bar.",
+  "description": "Work Address TimeTracker is a desktop timer for freelancers and small teams. Select a client project, add a note if useful, and start the timer. The Work Address dashboard lets you review the worklogs and share a report link with a client.\n\n## Features\n- Start and stop the timer from the Mac menu bar.\n- Keep recording offline and sync worklogs when the connection returns.\n- Show people's time and supported coding-agent activity separately in project reports.\n\n## Where it fits\nThe timer is designed around client projects and reports. It pairs with a Work Address dashboard, which can run on the hosted service or on your own server.\n\n## Privacy and requirements\nThe download runs on Apple silicon and Intel Macs with macOS 13 Ventura or later. The developer's installation guide describes the first-launch approval for the non-notarized build. Pairing uses the browser. Worklogs sync to the dashboard you choose. Screenshot and foreground-app recording depend on project settings and macOS permissions. The dashboard and API are available separately under the MIT license.\n\n## Pricing\nThe desktop app is free to download. The hosted dashboard has a free plan and an optional Premium subscription.",
+  "pricingType": "free",
+  "billingType": null,
+  "pricingDetails": "Free desktop download. The hosted dashboard has a free plan and optional Premium.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "time-tracking"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://address.work/logo.png",
+      "altText": "Work Address logo"
+    },
+    "preview": {
+      "sourceUrl": "https://address.work/_next/static/media/desktop-timer.37cnzougzheh9.webp",
+      "altText": "TimeTracker window with the project picker, timer, notes, and sync status"
+    },
+    "screenshots": []
+  }
+}
