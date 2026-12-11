@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "SayakaCleaner",
+  "slug": "sayakacleaner",
+  "websiteUrl": "https://genjux.app/SayakaCleaner/",
+  "tagline": "A careful Mac storage cleaner that lists every item and moves only what you choose to the Trash.",
+  "description": "SayakaCleaner is a storage cleaner for macOS that finds caches, installers, Xcode build data and developer leftovers, shows every item it found, and moves only the items you confirm to the macOS Trash. Scanning only looks; nothing changes until you choose and confirm.\n\nThe app is built around review rather than automatic cleanup. Clean starts with nothing selected, each item is listed with its size and why it was found, and items that are unsafe to move are left out with the reason. Everything moved to the Trash can be put back until the Trash is emptied.\n\n## Features\n\n- Clean: one scan looks through installers in Downloads and folders you add, app and developer caches, Xcode build data per project, rebuildable build output in project folders, logs and caches of AI coding tools, and large cache folders no rule describes yet.\n- Apps: lists installed apps largest on disk first, lets you search and filter by location, and moves an app to the Trash with or without its listed settings and caches. It also finds leftovers of removed apps.\n- Space: draws a chosen folder to scale, with bigger boxes for more space, and lets you dig into folders or switch to a sorted list before moving selected items to the Trash.\n- Developer: reviews Xcode simulators and runtimes with their sizes and last use, suggests unavailable simulators and older duplicates, and can move Git worktrees with no unsaved changes to the Trash.\n- History and Empty Trash: keeps a day-by-day record of what was moved and what happened to each item.\n- Permanent actions, such as erasing simulators and runtimes or emptying the Trash, each need a separate confirmation with a checkbox you tick yourself.\n\n## Where it fits\n\nSayakaCleaner suits Mac users and developers who want to reclaim disk space but prefer to see exactly what will be removed before anything moves. It is not an automatic cleaner: nothing is selected for you in Clean, Space and Developer, and the space is only freed once the Trash is emptied.\n\n## Privacy and requirements\n\nAccording to the developer, there is no analytics, advertising or tracking, and scan results and history stay on the Mac. The app goes online only for updates, licensing, and a network check you run yourself. Full Disk Access is not required, but some protected folders cannot be read without it; SayakaCleaner reports which places were not fully checked. It requires macOS 27 or later on Apple silicon Macs, is signed with an Apple Developer ID and notarized by Apple, and is currently English only. It is sold directly from the developer's website, not the Mac App Store.\n\n## Pricing\n\nScanning is free. Cleaning requires a one-time license of US$8.99 for up to 2 Macs. There is no subscription.",
+  "pricingType": "freemium",
+  "billingType": "one_time",
+  "pricingDetails": "Free to scan; cleaning requires a one-time US$8.99 license for up to 2 Macs. No subscription.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "storage-cleanup",
+    "app-uninstallers",
+    "developer-tools"
+  ],
+  "relatedAppSlugs": [
+    "daisydisk",
+    "pearcleaner",
+    "mole"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://genjux.app/SayakaCleaner/icon.png",
+      "altText": "SayakaCleaner application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://genjux.app/SayakaCleaner/shots/clean.jpg",
+      "altText": "SayakaCleaner Clean screen listing found items for review"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://genjux.app/SayakaCleaner/shots/apps.jpg",
+        "altText": "SayakaCleaner Apps screen showing installed apps sorted by size"
+      },
+      {
+        "sourceUrl": "https://genjux.app/SayakaCleaner/shots/space.jpg",
+        "altText": "SayakaCleaner Space screen drawing a folder's contents to scale"
+      }
+    ]
+  }
+}
