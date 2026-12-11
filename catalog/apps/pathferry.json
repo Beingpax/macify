@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "PathFerry",
+  "slug": "pathferry",
+  "websiteUrl": "https://pathferry.com/",
+  "tagline": "Finder extension for macOS that copies paths, creates files, opens apps, and puts path prompts on the clipboard for your local AI agent.",
+  "description": "PathFerry (formerly Qemtr) is a native macOS app with a Finder extension that adds file-path utilities and clipboard AI prompts to the Finder right-click menu. Instead of calling a model API or reading file bodies, it formats the paths you select into a prompt on the clipboard so you can paste it into a local AI agent you already use.\n\n## Features\n\nPathFerry adds one item to the Finder context menu with four submenus:\n\n- **Copy**: Copy an absolute path, repository-relative path (`Relative Path`), filename, file URL, or `Copy for AI`.\n- **New**: Create a folder or a file from a template (such as `Text File.txt`, `Markdown.md`, or `JSON.json`) in the folder you clicked or inside the folder you selected.\n- **Open**: Open the current selection in Terminal, Cursor, Visual Studio Code, or Xcode—only apps actually installed on your Mac appear—with support for adding more apps in Settings.\n- **AI**: Build a prompt from selected paths (such as `Ask AI about this…`, `Explain`, `Review`, or `Find Bugs`) and copy it to the clipboard to paste (`⌘V`) into your AI agent. For example, `Review` copies `\"Review the following for correctness, bugs, edge cases and maintainability:\"` followed by the selected path.\n- **Custom actions**: Add custom actions and file templates in Settings; both are stored locally.\n\n## Where it fits\n\nPathFerry fits macOS developers and technical users who work in Finder and want to pass paths to terminals, editors, or local AI agents directly from the context menu.\n\nTradeoffs:\n\n- **Mac only and closed source**: Built exclusively for macOS; source code is not public.\n- **Clipboard-only handoff**: PathFerry does not read file contents or connect to any AI model API; you paste (`⌘V`) the prompt into your own AI agent.\n- **One-time setup**: Apple does not enable Finder extensions automatically, so the extension must be turned on once after installation. Creating a file or handing a folder to another app also requires granting a working folder once.\n\n## Privacy and requirements\n\nPathFerry does not read file contents, call any AI API or model, require an account, or include analytics. Its privacy policy states that no data is collected on servers and settings stay local; the App Store privacy label is Data Not Collected.\n\n- **Requirements**: macOS 14.0 or later (Mac only).\n- **Releases**: First released 2026-09-24 as Qemtr; current version 1.0.2 (released 2026-10-30).\n- **Languages**: Available in 18 languages (English, Arabic, Dutch, French, German, Hindi, Indonesian, Italian, Japanese, Korean, Polish, Portuguese, Simplified Chinese, Spanish, Thai, Traditional Chinese, Turkish, Vietnamese).\n\n## Pricing\n\nFree to download. Copy and Open are free forever. New, AI Actions, and Custom Actions unlock with a one-time $9.99 USD in-app purchase (US; prices may vary by region), with no subscription and no account.",
+  "pricingType": "freemium",
+  "billingType": "one_time",
+  "pricingDetails": "Free to download. Copy and Open are free forever; New, AI Actions, and Custom Actions unlock with a one-time $9.99 USD in-app purchase (US; regional pricing may vary). No subscription and no account required.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "file-management",
+    "developer-tools"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/91/52/f99152d1-a9db-e407-6e79-d32b49b82f86/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "altText": "PathFerry macOS application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/25/d7/54/25d7548c-42f1-c9af-3682-f2f9e99aa582/01-menu.jpg/800x500bb.jpg",
+      "altText": "App Store screenshot of the PathFerry Finder right-click menu showing Copy, New, Open, and AI, with the Copy submenu open to Path, Relative Path, Filename, File URL, and Copy for AI."
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/26/fa/bb26fa8d-c216-9445-c687-b2efaf9d095b/02-actions.jpg/800x500bb.jpg",
+        "altText": "Finder right-click context menu showing the PathFerry Copy submenu with options for Path, Relative Path, Filename, File URL, and Copy for AI."
+      },
+      {
+        "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/0e/10/c30e108d-c125-67ed-8cdf-2546828ba344/03-local.jpg/800x500bb.jpg",
+        "altText": "Informational panel titled \"Paths only. Nothing leaves.\" listing \"No account – Nothing to sign in to\", \"No model API – We never send the file\", and \"Clipboard only – Prompts stay on this Mac\"."
+      }
+    ]
+  }
+}
