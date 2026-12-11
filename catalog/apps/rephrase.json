@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Rephrase",
+  "slug": "rephrase",
+  "websiteUrl": "https://rephrase.studio/?ref=macify",
+  "tagline": "Rewrite selected text in any Mac app with one shortcut",
+  "description": "Rephrase is a Mac menu-bar app that rewrites the text you select, in any app where copy and paste work. Press Control-Option-R and a floating panel streams the rewrite. Press Return to paste it over your selection, or Esc to cancel. You do not copy anything into a chatbot or write a prompt.\n\nAuto picks a style from your text and the app you are in. You can also choose Professional, Friendly, Concise, or Fix grammar. The rewrite keeps the language of your text.\n\n## Features\n\n- One global shortcut, Control-Option-R, which you can change in Settings.\n- A floating panel streams the rewrite, then Return pastes it back.\n- Four styles plus Auto. Command-0 to Command-4 switch styles.\n- Custom styles with your own instruction (Pro).\n- Command-K lists every action. Show Changes marks what the rewrite changed.\n- Lives in the menu bar, with no Dock icon.\n- No API key or model to set up.\n\n## Limitations\n\n- Bold, links, and lists in the rewritten part are not kept. Plain line breaks are.\n- There is no offline mode. Every rewrite goes through the Rephrase API.\n- The app interface is in English only.\n\n## Privacy and requirements\n\nThe developer states that your text goes to the Rephrase API and Google's Gemini API to write the rewrite, and that Rephrase does not store your text or the rewrite. With Auto on, the default, the app name, the window title, and the first 1,500 characters also go to TypeSafe to pick a style, and TypeSafe may keep them. Pick a style yourself to turn Auto off.\n\nRephrase needs macOS 14 Sonoma or later on an Intel or Apple silicon Mac, and the Accessibility permission. It is a direct download, not in the Mac App Store, and updates arrive through Sparkle.\n\n## Pricing\n\nThe first 10 rephrases need no account. The Free plan gives 20 a month with no card. Pro costs $4.99 a month or $29.99 a year, has no monthly limit, and starts with a 7-day free trial. Prices include VAT.",
+  "pricingType": "freemium",
+  "billingType": "subscription",
+  "pricingDetails": "Free plan with 20 rephrases a month. Pro is $4.99 a month or $29.99 a year, with a 7-day free trial.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": ["ai", "text-utilities", "menu-bar-utilities"],
+  "relatedAppSlugs": ["rewritebar", "popclip"],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://rephrase.studio/app-icon-light.png",
+      "altText": "Rephrase application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://rephrase.studio/rephrase-launch-poster.jpeg",
+      "altText": "Rephrase app icon above the line Rewrite selected text anywhere on your Mac, with the Control-Option-R shortcut, the Professional and Friendly styles, and a custom TL;DR style"
+    },
+    "screenshots": []
+  }
+}
