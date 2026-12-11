@@ -1,0 +1,53 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Lumadio",
+  "slug": "lumadio",
+  "websiteUrl": "https://genjux.app/apps/lumadio",
+  "tagline": "A menu bar app that controls the brightness of every display and the volume of every app on your Mac.",
+  "description": "Lumadio is a menu bar app for macOS that sets the brightness of every display you own and the volume of every app you run. It can save the whole setup as a scene, so a movie night or a client call is one click away.\n\nIt comes in two versions. The Mac App Store version runs in Apple's sandbox, while the direct download talks to monitors over the cable and adds hardware brightness and other features the App Store version does not allow.\n\n## Features\n\n- Displays: brightness for the built-in screen and every external monitor, dimming below the lowest setting, color filters and .cube LUTs, and resolution, refresh rate and mirroring controls.\n- App audio: volume, mute and boost up to 400% per app, sending each app to its own speaker, 10-band EQ and AutoEQ headphone profiles, and muting the mic with one hotkey.\n- Scenes and automation: save display and audio settings together and switch them from the menu bar, a hotkey or Apple Shortcuts, or automatically when an app opens, a display connects, or the sun sets.\n- Devices: control TV power and input over HDMI-CEC, Denon, Marantz and Sony receivers, and monitor speaker volume.\n- Direct version only: built-in hardware brightness and contrast over DDC, Night Shift control, brightness sync and ambient light, media keys and a command line.\n\n## Where it fits\n\nLumadio suits people who use several displays or many audio apps and would otherwise need separate tools for brightness, per-app volume and audio routing. The tradeoff is the split between versions: the App Store version handles hardware display control through a network relay, and Pro bought in one version does not unlock the other.\n\n## Privacy and requirements\n\nAccording to the developer, settings stay on the Mac, there are no ad trackers, and Lumadio never records what you hear or uploads diagnostics on its own. Per-app audio control needs the audio-recording permission, but the app does not record or save audio. It requires an Apple silicon Mac with macOS 14.2 or later and needs no account.\n\n## Pricing\n\nEverything you control by hand is free, including three custom scenes. Pro is an optional one-time purchase: US$4.99 on the Mac App Store or US$9.99 for the direct version (up to 2 Macs). There is no subscription.",
+  "pricingType": "freemium",
+  "billingType": "one_time",
+  "pricingDetails": "Free basics; optional one-time Pro: US$4.99 (Mac App Store) or US$9.99 (direct). No subscription.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "menu-bar-utilities",
+    "display-management"
+  ],
+  "relatedAppSlugs": [
+    "betterdisplay",
+    "lunar",
+    "displaybuddy"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://genjux.app/apps/lumadio/app-icon.png",
+      "altText": "Lumadio application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/f1/03/92f1031d-603a-00e0-0436-4089558b79df/01-overview.png/800x500bb.jpg",
+      "altText": "Lumadio overview of display brightness and per-app audio controls"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7a/5a/50/7a5a5090-e68d-10f6-8b19-716d9703c0aa/02-audio.png/800x500bb.jpg",
+        "altText": "Lumadio per-app volume and audio routing controls"
+      },
+      {
+        "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/e1/27/4fe127e1-001d-7743-31c4-a6a4fea13e28/03-displays.png/800x500bb.jpg",
+        "altText": "Lumadio display brightness controls"
+      },
+      {
+        "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ed/35/64/ed3564d2-5a45-1b3c-e5e3-be08b883cc35/04-scenes.png/800x500bb.jpg",
+        "altText": "Lumadio saved scenes for displays and app audio"
+      },
+      {
+        "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/eb/7e/e1eb7eeb-190b-44c8-c516-3f51584d323c/05-automation.png/800x500bb.jpg",
+        "altText": "Lumadio scene automation settings"
+      }
+    ]
+  }
+}
