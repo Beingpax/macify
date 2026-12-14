@@ -1,0 +1,60 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "DiskFox",
+  "slug": "diskfox",
+  "websiteUrl": "https://diskfox.app/",
+  "tagline": "See what grew on your Mac's disk, when and the likely cause, then review cleanup before anything moves.",
+  "description": "DiskFox is a disk-space analyzer for macOS that keeps a dated history of your storage. Instead of showing only what is large today, it compares scans and lists what grew, when it grew and the likely cause, such as a macOS update downloading Apple Intelligence models or a new iOS simulator runtime.\n\nCleanup is review-first: DiskFox prepares suggestions, but nothing is removed until you review and confirm them, and selected files normally move to the Trash. Each cleanup is kept in a history so you can check what was freed and see if the same storage comes back.\n\n## Features\n\n- Compare scans to see which kinds of storage grew, with dated changes. Causes macOS cannot confirm are labelled \"Likely\".\n- Look inside System Data and other places storage builds up, from Xcode DerivedData and simulator runtimes to iPhone backups, Docker disk images and Time Machine local snapshots.\n- Browse largest files, applications with their data and caches, and a storage map coloured by what grew.\n- Find exact duplicates, verified by reading the files locally.\n- Review cleanup before anything moves, then keep a record of each cleanup in Cleanup History.\n- Get a warning when storage you cleared starts to return.\n\n## Where it fits\n\nDiskFox fits the moment when free space has dropped and you want to know why, not only what is big. DaisyDisk draws a detailed map of what is large today, and CleanMyMac is a broad maintenance suite; DiskFox focuses on storage history and review. It has no malware scanner or speed-up tools.\n\n## Privacy and requirements\n\nDiskFox runs on macOS 14 Sonoma or later, on Apple silicon and Intel. The developer says file contents and file names never leave the Mac and there is no account. The app goes online to check for updates and the licence, and sends anonymous usage counts that are on by default and can be switched off in Settings. Full Disk Access is optional and lets it measure protected locations such as Mail and device backups. Its optional AI tools come with a bought licence, use Apple's on-device model and need Apple Intelligence turned on.\n\n## Pricing\n\nDiskFox has a 14-day free trial with no card needed. After that it is a one-time purchase: $10.99 for up to 2 Macs, or DiskFox Family at $17.99 for up to 5 Macs. Prices are shown in pounds and euros in those regions.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "14-day free trial; $10.99 one-time for 2 Macs, or $17.99 for 5 Macs",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "storage-cleanup"
+  ],
+  "relatedAppSlugs": [
+    "daisydisk",
+    "mole",
+    "pearcleaner"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://diskfox.app/icon.png",
+      "altText": "DiskFox application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://diskfox.app/og.png",
+      "altText": "DiskFox showing what grew on a Mac's disk this week"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://diskfox.app/images/product/what-changed-light.webp",
+        "altText": "What Changed: storage that grew since the last scan, with dates and likely causes"
+      },
+      {
+        "sourceUrl": "https://diskfox.app/images/product/home-light.webp",
+        "altText": "DiskFox home screen with free space and recent changes"
+      },
+      {
+        "sourceUrl": "https://diskfox.app/images/product/cleanup-review-light.webp",
+        "altText": "Cleanup review before files move to the Trash"
+      },
+      {
+        "sourceUrl": "https://diskfox.app/images/product/storage-trends-light.webp",
+        "altText": "Storage Trends over time"
+      },
+      {
+        "sourceUrl": "https://diskfox.app/images/product/duplicates-light.webp",
+        "altText": "Exact duplicate files found on the Mac"
+      },
+      {
+        "sourceUrl": "https://diskfox.app/images/product/cleanup-history-light.webp",
+        "altText": "Cleanup History showing what each cleanup freed"
+      }
+    ]
+  }
+}
