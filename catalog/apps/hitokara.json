@@ -1,0 +1,51 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "Hitokara",
+  "slug": "hitokara",
+  "websiteUrl": "https://hitokara.app/en/",
+  "tagline": "Karaoke-style lyrics with furigana and romaji for the songs you play in Apple Music.",
+  "description": "Hitokara turns the songs you play in Apple Music into karaoke. Lyrics light up word by word in sync with the song, with furigana over every kanji or romaji for people who can't read Japanese.\n\nOn the Mac it shows lyrics for whatever is playing in the Music app, or plays Apple Music songs itself, and can keep lyrics in the menu bar or in a floating window over other apps.\n\n## Features\n\n- Furigana over kanji, or romaji instead, in Japanese songs with lyrics.\n- Katakana readings for Korean lyrics.\n- Karaoke layout that wipes lyrics word by word, or a scrolling layout.\n- Duet parts in two colors on songs with duet lyrics.\n- A translation line under foreign-language lyrics.\n- Lyrics timing can be nudged in 0.1-second steps and is remembered per song.\n- Import your own LRC or TTML lyrics when the match is wrong.\n- Friends on the same Wi-Fi can add songs from their iPhone, iPad or Mac.\n\n## Where it fits\n\nFor J-pop, anime and K-pop fans who want to sing along at home or follow lyrics while working. Unlike Apple Music's own lyrics view, it adds furigana and romaji to Japanese lyrics. It only works with Apple Music.\n\n## Requirements\n\nmacOS 26 or later and an Apple Music subscription. Also available on iPhone, iPad and Apple TV.\n\n## Pricing\n\nFree to download. Lyrics, furigana and song requests are free. Premium, sold as a monthly or yearly subscription with a 7-day free trial or as a one-time purchase, adds the official music video behind the lyrics.",
+  "pricingType": "freemium",
+  "billingType": "subscription",
+  "pricingDetails": "Free; Premium available monthly, yearly or as a one-time purchase.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "media-players",
+    "menu-bar-utilities"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://hitokara.app/icon-512.png",
+      "altText": "Hitokara application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://macpip.com/up/830a6f79d4fa0e4d10807b6e.jpg",
+      "altText": "Hitokara on a Mac showing Japanese lyrics with furigana over a music video"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://macpip.com/up/8cdf909ca7a990c8dcdc9df7.jpg",
+        "altText": "Hitokara karaoke view wiping lyrics word by word"
+      },
+      {
+        "sourceUrl": "https://macpip.com/up/bef694ef49b14a3821e38e41.jpg",
+        "altText": "Hitokara showing furigana over kanji"
+      },
+      {
+        "sourceUrl": "https://macpip.com/up/52efc30102cceba7542cb007.jpg",
+        "altText": "Hitokara showing romaji readings"
+      },
+      {
+        "sourceUrl": "https://macpip.com/up/a6ad9d71778f14fe636df0c0.jpg",
+        "altText": "Hitokara duet lyrics in two colors"
+      },
+      {
+        "sourceUrl": "https://macpip.com/up/811f3fee157a112153e9480d.jpg",
+        "altText": "Hitokara floating lyrics window on the Mac desktop"
+      }
+    ]
+  }
+}
