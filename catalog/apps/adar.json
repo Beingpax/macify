@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Adar",
+  "slug": "adar",
+  "websiteUrl": "https://adargit.com/",
+  "tagline": "Manage Git worktrees in separate tabs and check incoming commits from the Mac menu bar.",
+  "description": "Adar is a desktop Git client for Apple silicon Macs. Open an existing repository, follow its branches in the commit graph and inspect a diff before staging individual lines.\n\nWhen an urgent fix interrupts a feature, create a worktree from the main branch. The fix opens in a separate folder and tab, leaving the unfinished edits in the original tab. Each worktree can have its own terminal.\n\n## Features\n\n- Check recent commits and switch projects from the macOS menu bar.\n- Inspect a worktree against its base branch, including changes that have yet to be committed.\n- Find a commit after a reset in the visual reflog and create a recovery branch while the commit is still available.\n- Open a repository from Terminal with the optional adar command.\n\n## Privacy and requirements\n\nAdar runs the system Git on your Mac and needs no Adar account. Local repositories stay on disk. Network operations such as fetch and push contact the configured remote and can use existing SSH keys or the macOS Keychain. Pull request integrations are optional.\n\nThe signed and notarized Mac build requires Apple silicon (M1 or newer), a recent version of macOS and Git 2.26 or later. Intel Macs are unsupported.\n\n## Pricing\n\nAdar is free for public and private repositories. The source is available under the MIT license.",
+  "pricingType": "free",
+  "billingType": null,
+  "pricingDetails": "Free for public and private repositories.",
+  "sourceType": "open_source",
+  "youtubeUrl": null,
+  "categories": [
+    "developer-tools"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://raw.githubusercontent.com/mikelgarciaurbina/adar/main/build/icon.png",
+      "altText": "Adar antlers icon"
+    },
+    "preview": {
+      "sourceUrl": "https://raw.githubusercontent.com/mikelgarciaurbina/adar/main/site/src/assets/screenshot.png",
+      "altText": "Adar commit graph with branch labels and a list of changed files"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/mikelgarciaurbina/adar/main/site/src/assets/worktrees.png",
+        "altText": "Working with Git worktrees in Adar"
+      },
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/mikelgarciaurbina/adar/main/site/src/assets/recover.png",
+        "altText": "Finding lost commits in Adar"
+      }
+    ]
+  }
+}
