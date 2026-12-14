@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "UsageBeacon",
+  "slug": "usagebeacon",
+  "websiteUrl": "https://david-cohen974.github.io/usage-beacon/",
+  "tagline": "Track Cursor, Claude and Codex usage budgets from the macOS menu bar, widgets and a floating HUD.",
+  "description": "UsageBeacon is a native macOS menu bar app for tracking AI vendor usage budgets without living inside vendor dashboards all day. It shows remaining usage, budgets and reset windows for Cursor, Claude and Codex in one place.\n\nThe app runs as a menu bar extra with an optional compact meter showing the selected provider's remaining percentage. Clicking it opens an overview of every connected source. The same live snapshot is available as Notification Center and desktop widgets and as an optional always-on-top floating HUD that can be shown or hidden with a global shortcut.\n\n## Features\n\n- Track remaining monthly budget, remaining spend per working day, today's spend and last prompt cost where the provider exposes them.\n- Connect Codex through the existing local app or CLI sign-in, Cursor and Claude through a signed-in web session or an admin API key, or configure a manual budget or custom REST endpoint.\n- Adjust the per-working-day runway using selected macOS calendars for vacations and holidays.\n- Show or hide the floating HUD from anywhere with the system-wide Shift-Command-U shortcut.\n- Update automatically through a Sparkle 2 feed; tagged releases are Developer ID signed and notarized by Apple.\n- Store provider secrets in the macOS Keychain, with retry and backoff protection around provider refreshes.\n\n## Where it fits\n\nUsageBeacon suits Mac users who work across several AI coding tools and want one glanceable budget signal instead of checking each vendor dashboard. Single-provider menu bar trackers cover one vendor; UsageBeacon's extensible provider model covers several vendors and custom endpoints, at the cost of depending on what each provider exposes. Claude Personal, for example, does not expose daily spend or per-prompt cost, so the app marks those metrics as not provided.\n\n## Privacy and requirements\n\nProvider secrets are stored in the macOS Keychain, and usage and budgets are fetched directly from vendor endpoints or signed-in local sessions, with no backend required. Calendar access is optional and only used for working-day calculations. According to the developer's README, Firebase crash reporting is on for new installations with a first-launch disclosure and an easy opt-out, while anonymous usage analytics remain off by default under a separate setting; telemetry never includes API keys, cookies, account identifiers, provider responses, URLs, spending, budgets, limits, or token usage.\n\nThe signed and notarized builds require macOS 14 or later and run on Apple silicon and Intel Macs.\n\n## Pricing\n\nUsageBeacon is free and open source under the MIT license.",
+  "pricingType": "free",
+  "billingType": null,
+  "pricingDetails": "Free and open source under the MIT license.",
+  "sourceType": "open_source",
+  "youtubeUrl": null,
+  "categories": [
+    "ai",
+    "developer-tools",
+    "menu-bar-utilities"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://david-cohen974.github.io/usage-beacon/assets/app-icon.png",
+      "altText": "UsageBeacon application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://david-cohen974.github.io/usage-beacon/assets/usagebeacon-mac-workspace.png",
+      "altText": "MacBook showing the UsageBeacon meter in the macOS menu bar"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/David-Cohen974/usage-beacon/main/implementation-desktop.png",
+        "altText": "UsageBeacon website hero showing the menu bar popover, Notification Center widget and floating HUD"
+      }
+    ]
+  }
+}
