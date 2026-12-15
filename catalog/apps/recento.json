@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "Recento",
+  "slug": "recento",
+  "websiteUrl": "https://1dot.ai/Recento-macos-recents-app",
+  "tagline": "Find any recent file on your Mac in a flash.",
+  "description": "Recento puts your recent documents, downloads, screenshots, zips and videos in one overlay behind a single global hotkey, ready to drag into any app.\n\n- Smart filters by type, folder or date\n- Favorites\n- Clipboard history\n- Time tracker and timers\n- Runs from the menu bar or a floating, pinned window; dark mode\n\n**Privacy:** it only shows what is already on your Mac and uploads nothing.\n\n**Requirements:** macOS 11 or later, Apple Silicon and Intel. Available on the Mac App Store.\n\n**Pricing:** free forever; Recento Plus is a $19.99 one-time purchase. No subscription.",
+  "pricingType": "freemium",
+  "billingType": "one_time",
+  "pricingDetails": "Free forever. Recento Plus $19.99 one-time in-app purchase. No subscription.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "menu-bar-utilities",
+    "file-management",
+    "clipboard-managers",
+    "productivity"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3f/b2/1d/3fb21d97-4497-11a2-83e5-a319f8a7a918/Placeholder.mill/512x512bb.png",
+      "altText": "Recento application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d0/09/81/d0098178-48bf-f07b-c0e3-9e64098083ec/1.png/1280x800bb.png",
+      "altText": "Recento overlay showing recent files on macOS"
+    },
+    "screenshots": []
+  }
+}
