@@ -1,0 +1,47 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "Recento Pro",
+  "slug": "recento-pro",
+  "websiteUrl": "https://1dot.ai/recento-pro",
+  "tagline": "14 premium Mac utilities in one native app.",
+  "description": "Recento Pro replaces a stack of single-purpose utilities with one native Swift app.\n\nModules: Snap (screenshots and recording), Clipboard (history), Drop (file shelf), Track (time tracking), Dial (radial launcher), Workspaces, Focus (focus sessions), Guard (anti-theft alarm), Slide, Tap, Stats (menu bar system stats), Battery (battery care), Recents MenuBar and Utilities (system tools).\n\nEvery module works in the free version; one licence removes the limits. No account needed.\n\n**Requirements:** macOS 14 Sonoma or later, Apple Silicon and Intel. Direct download, notarized.\n\n**Pricing:** free version with no expiry; $99 lifetime licence (one payment, free updates) or $9.99/month with a 2-day trial.",
+  "pricingType": "freemium",
+  "billingType": "subscription",
+  "pricingDetails": "Free version, no expiry. $99 lifetime licence (one-time) or $9.99/month with a 2-day trial.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "productivity",
+    "menu-bar-utilities",
+    "screenshots",
+    "clipboard-managers",
+    "time-tracking",
+    "system-monitoring",
+    "focus-timers"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://1dot.ai/recento-pro/recentopro-website-icons/recento-pro.png",
+      "altText": "Recento Pro application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://1dot.ai/recento-pro/overview.png",
+      "altText": "Overview of Recento Pro modules"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://1dot.ai/recento-pro/snap.png",
+        "altText": "Recento Pro Snap screenshot module"
+      },
+      {
+        "sourceUrl": "https://1dot.ai/recento-pro/clipboard.png",
+        "altText": "Recento Pro clipboard history"
+      },
+      {
+        "sourceUrl": "https://1dot.ai/recento-pro/track-dashboard.png",
+        "altText": "Recento Pro time tracking dashboard"
+      }
+    ]
+  }
+}
