@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "Kare",
+  "slug": "kare",
+  "websiteUrl": "https://kare.dmparis.fr/",
+  "tagline": "Draw a zone on your screen: the text or table inside is copied, one value per cell.",
+  "description": "Kare is a Mac menu-bar app that copies the text or the table inside any area of your screen. Draw a zone and the result lands on the clipboard; pasted into Excel or Numbers, a table keeps one value per cell.\n\nThe recognition is done by macOS on your Mac, so there is no account to create. Kare is built and run day to day by an AI agent for an independent developer.\n\n## Features\n\n- Copy plain text from any area of the screen, including content that cannot be selected, such as images or video frames.\n- Copy a table from the screen and paste it with each value in its own cell in Excel or Numbers.\n- Live in the menu bar and start a capture from a keyboard shortcut.\n- Try it for 14 days before paying.\n\n## Where it fits\n\nKare fits people who regularly move data from screenshots, PDFs or video into a spreadsheet. TextSniper and Shottr also offer text capture; Kare's focus is keeping tables in cells. Its trade-off: it is not notarised, so macOS asks you to confirm opening it once, and it requires Apple silicon.\n\n## Privacy and requirements\n\nKare requires macOS 14 or later on a Mac with Apple silicon, and Screen Recording permission to read the selected area. Text recognition runs on the Mac. According to the developer, no account is needed and nothing is sent; the only network connection is the update check you start yourself.\n\n## Pricing\n\nKare has a 14-day free trial, then a one-time payment of 1 euro for a lifetime licence.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "14-day trial, then a one-time payment of 1 euro for a lifetime licence",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "ocr-text-capture",
+    "text-utilities"
+  ],
+  "relatedAppSlugs": [
+    "textsniper",
+    "shottr"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://kare.dmparis.fr/apple-touch-icon.png",
+      "altText": "Kare application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://kare.dmparis.fr/images/en-1-kare.png",
+      "altText": "Kare menu bar app"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://kare.dmparis.fr/images/en-3-tableaux.png",
+        "altText": "A table copied by Kare into spreadsheet cells"
+      }
+    ]
+  }
+}
