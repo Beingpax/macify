@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "Quick X Folder Preview",
+  "slug": "quick-x-folder-preview",
+  "websiteUrl": "https://1dot.ai/QuickFolderPreview-macos",
+  "tagline": "Press Space to see inside folders and archives in Finder.",
+  "description": "Quick X Folder Preview adds 13 Quick Look extensions to macOS.\n\n- Press Space in Finder to see inside folders and ZIP, RAR, 7Z or TAR archives, and pull out a single file without unpacking.\n- Previews source code in about 85 languages, Markdown with Mermaid and math, Jupyter notebooks, CSV, subtitles, torrents, ebooks and comics.\n\n**Requirements:** macOS 13 Ventura or later, Apple Silicon and Intel. Direct download; signed, notarized and sandboxed.\n\n**Pricing:** 14-day free trial, then $4.99 one-time lifetime licence.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "14-day free trial, then $4.99 one-time lifetime licence.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "file-management",
+    "archive-utilities",
+    "developer-tools"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://1dot.ai/Quick-Folder-Preview.png",
+      "altText": "Quick X Folder Preview application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://1dot.ai/quick-x-slide-folder-structure.webp",
+      "altText": "Quick Look preview of a folder's structure in Finder"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://1dot.ai/quick-x-slide-zip-contents.webp",
+        "altText": "Quick Look preview of ZIP archive contents"
+      },
+      {
+        "sourceUrl": "https://1dot.ai/quick-x-slide-folder-images.webp",
+        "altText": "Quick Look preview of a folder of images"
+      },
+      {
+        "sourceUrl": "https://1dot.ai/quick-x-slide-code-project-zip.webp",
+        "altText": "Quick Look preview of a zipped code project"
+      }
+    ]
+  }
+}
