@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "Apple Notes Exporter Pro",
+  "slug": "apple-notes-exporter-pro",
+  "websiteUrl": "https://1dot.ai/notes-exporter-macos",
+  "tagline": "Export, back up and convert Apple Notes on your Mac.",
+  "description": "Apple Notes Exporter Pro exports your Apple Notes to 15 formats, including PDF, Word, Markdown, HTML, Obsidian, Evernote and JSON, keeping attachments, formatting and folder structure.\n\n- Batch export\n- Scheduled daily, weekly or monthly exports\n- Backups to S3-compatible storage such as Amazon S3, Cloudflare R2 and Backblaze B2\n- JSONL export for LLM training data\n\n**Privacy:** everything runs locally.\n\n**Requirements:** macOS 11 Big Sur or later, Apple Silicon and Intel. Direct download.\n\n**Pricing:** $9.99 one-time with lifetime updates.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "$9.99 one-time with lifetime updates.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "notes-writing",
+    "file-transfer"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://1dot.ai/apple-notes-exporter-pro-logo.png",
+      "altText": "Apple Notes Exporter Pro application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://1dot.ai/notes-exporter-pro-bulk-export.png",
+      "altText": "Bulk export of Apple Notes in Apple Notes Exporter Pro"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://1dot.ai/notes-exporter-s3-backup.webp",
+        "altText": "S3-compatible backup settings in Apple Notes Exporter Pro"
+      }
+    ]
+  }
+}
