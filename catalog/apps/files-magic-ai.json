@@ -1,0 +1,39 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "Files Magic AI",
+  "slug": "files-magic-ai",
+  "websiteUrl": "https://1dot.ai/files-magic-ai",
+  "tagline": "The AI file organizer and renamer for Mac.",
+  "description": "Files Magic AI is a Mac utility that organizes, renames, and cleans up files. It combines three tools: AI Organize for sorting loose files into folders, Magic Rename for giving unclear files descriptive names, and System Cleaner for reclaiming disk space.\n\nChanges are shown for review before they happen. AI Organize proposes a folder structure that you review and edit before any file moves, and recent moves can be undone. System Cleaner sends items to the Trash first instead of deleting them instantly.\n\n## Features\n\n- **AI Organize** sorts loose files into folders from a template you choose. You review the plan before anything moves, and recent organizations can be undone.\n- **Auto-organize** watched folders such as Downloads and Desktop as new files arrive.\n- **Magic Rename** reads the text inside files, screenshots, and images (with OCR) to suggest clear names. Supported formats include PDF, images, Word, Excel, PowerPoint, OpenDocument, EPUB, RTF, HTML, and plain text.\n- **Smart Rename, Magic Folders, and Batch Rename** cover single files, whole folders, folders that rename new files automatically, and rules-based batch renaming.\n- **Rename engine choice**: run Magic Rename on-device or with Cloud AI. Undo and Revert to Original restore earlier names.\n- **System Cleaner** finds duplicate files, old installers such as DMGs, app leftovers, and developer caches such as node_modules, Xcode, Flutter, and Gradle. Items go to the Trash first and are never removed instantly.\n- Works with locally synced iCloud Drive, Dropbox, and Google Drive folders.\n\n## Where it fits\n\nFiles Magic AI suits people with crowded Downloads or Desktop folders, scanned documents with generic names, or developer projects that accumulate large caches. Compared with rule engines such as Hazel, it proposes a structure with AI for you to approve instead of requiring hand-written rules; it is not a scripting tool.\n\n## Privacy and requirements\n\nThe developer says folders are never uploaded and AI Organize sends filenames only. Magic Rename can run entirely on the Mac; when you choose the Cloud AI engine, the text read from the file being renamed is sent to produce a name. Requires macOS 12 Monterey or later on Apple Silicon or Intel. Distributed as a direct download, not through the Mac App Store.\n\n## Pricing\n\nFreemium. The free plan includes 25 AI rename credits, organizing one folder, and every System Cleaner module. Paid plans are $6.99 per month, $34.99 per year, or $49.99 for a lifetime licence; the monthly and yearly plans include a 3-day free trial.",
+  "pricingType": "freemium",
+  "billingType": "subscription",
+  "pricingDetails": "Free plan. $6.99/month, $34.99/year or $49.99 lifetime. 3-day free trial on monthly and yearly plans.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "file-management",
+    "ai",
+    "storage-cleanup"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://1dot.ai/filesmagiclogonew.png",
+      "altText": "Files Magic AI application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://1dot.ai/magic-rename-review-names.webp",
+      "altText": "Files Magic AI Magic Rename showing suggested file names for review before renaming"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://1dot.ai/before-files-magic-ai.webp",
+        "altText": "A cluttered folder before organizing with Files Magic AI"
+      },
+      {
+        "sourceUrl": "https://1dot.ai/after-files-magic-ai.webp",
+        "altText": "The same folder after Files Magic AI AI Organize sorted the files into folders"
+      }
+    ]
+  }
+}
