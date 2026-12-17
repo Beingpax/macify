@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "AITerm",
+  "slug": "aiterm",
+  "websiteUrl": "https://ai-term.com/",
+  "tagline": "A native Mac terminal with AI that suggests commands you review and approve before they run.",
+  "description": "AITerm is a native terminal for Apple Silicon Macs with AI built into the command loop. You describe a task in plain English, and AITerm proposes an editable command with a risk label; nothing runs until you approve it.\n\nIt keeps the parts of a normal terminal: your shell, SSH, tabs, split panes, saved workspaces and searchable history. /fix suggests a next step after an error, and /explain describes output in plain English.\n\n## Features\n\n- Plain-English requests become editable commands that you approve before they run.\n- /fix and /explain for errors and output.\n- Local AI through Ollama, or your own OpenAI, Anthropic, Gemini or OpenRouter key.\n- Risk labels, dry-run previews and adjustable safety profiles.\n- Tabs, split panes, saved workspaces and searchable history.\n\n## Where it fits\n\nAITerm suits Mac developers and terminal users who want AI help with commands while keeping review and control. The tradeoff is that it runs only on Apple Silicon Macs with macOS 13 or later.\n\n## Privacy and requirements\n\nAccording to the developer, AITerm is local-first: terminal activity, files and AI prompts are not sent to Vega LLC, and the app has no analytics. Local Ollama requests stay on the Mac; cloud requests go directly to the chosen provider, with common secret patterns redacted first. Requires macOS 13 or later on Apple Silicon. No account is needed for the free app.\n\n## Pricing\n\nFreemium. The core app is free forever. Pro costs $9.99 per month or $99 per year per seat and adds runbooks, a multi-step agent and Claude/ChatGPT subscription connections. A 14-day Pro trial starts on first launch.",
+  "pricingType": "freemium",
+  "billingType": "subscription",
+  "pricingDetails": "Free core; Pro $9.99/month or $99/year per seat; 14-day Pro trial.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "developer-tools"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://ai-term.com/assets/site/seal-aiterm-icon.png",
+      "altText": "AITerm application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://ai-term.com/assets/site/aiterm-workspace.png",
+      "altText": "AITerm workspace with terminal and AI command suggestion"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://ai-term.com/assets/site/aiterm-provider-settings.png",
+        "altText": "AITerm AI provider settings"
+      }
+    ]
+  }
+}
