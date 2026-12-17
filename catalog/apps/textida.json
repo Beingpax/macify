@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Textida",
+  "slug": "textida",
+  "websiteUrl": "https://textida.nks-hub.cz/en/",
+  "tagline": "Open logs and data files larger than memory, with hex, Markdown and JSON, XML, YAML and CSV views.",
+  "description": "Textida is a text editor for Windows, macOS and Linux that reads documents in pages from disk instead of loading them whole, so it can open logs and data files larger than the Mac's memory. Edits are kept separately and saved without changing the bytes you did not touch.\n\nBesides plain text, it has a hex view over the same document, Markdown reading and editing, and structured views for JSON, XML, YAML and CSV.\n\n## Features\n\n- Literal and regular-expression search with cancellation, and navigation by line or byte offset.\n- Encoding detection and explicit conversion, with a hex view of the same document.\n- Markdown reading, editing and source modes with a dockable headings panel.\n- Source, tree, table and graph views for JSON, JSONC, XML, YAML and NEON; CSV and TSV as an editable table.\n- A Git commit panel with per-change selection and incoming and outgoing counts.\n- Ten colour themes, with import from TextMate and VS Code themes.\n- An optional MCP server that lets an AI assistant search a tab you choose to share and propose edits, which you review before applying.\n\n## Where it fits\n\nTextida suits people who open large logs, exports and configuration files and want one editor for text, hex and structured data. It is a young project (first release in October 2026); it is not an IDE, and the Linux build is still a preview.\n\n## Privacy and requirements\n\nTextida needs macOS 14 or later and ships separate DMGs for Apple silicon and Intel; from version 0.1.15 the macOS app is signed with Developer ID and notarized by Apple. Documents are ordinary local files. According to the developer, Textida checks a signed update feed a few seconds after start and then once a day; setting `updates.checkOnStart` to false turns the automatic check off.\n\n## Pricing\n\nFree and open source under the MIT licence.",
+  "pricingType": "free",
+  "billingType": null,
+  "pricingDetails": "Free, MIT licence",
+  "sourceType": "open_source",
+  "youtubeUrl": null,
+  "categories": [
+    "developer-tools",
+    "text-utilities"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://textida.nks-hub.cz/img/textida/icon.png",
+      "altText": "Textida application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://textida.nks-hub.cz/img/textida/markdown-0.1.15.png",
+      "altText": "Markdown source beside its preview in Textida 0.1.15"
+    },
+    "screenshots": []
+  }
+}
