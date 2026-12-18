@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "iKnowMyMac",
+  "slug": "iknowmymac",
+  "websiteUrl": "https://iknowmymac.com/",
+  "tagline": "Keeps a history of what your Mac did: what woke it, which app drained the battery, USB devices, login items and slowdowns.",
+  "description": "iKnowMyMac is a native Mac app that records what your Mac does over time. Activity Monitor shows the present; iKnowMyMac keeps the history, so you can scrub back to any moment and see what was running, what changed and why the Mac was slow.\n\nIt is built in Swift and SwiftUI for Apple silicon, with a read-only helper for the system data that needs one.\n\n## Features\n\n- A timeline of CPU, memory, GPU, disk, network and battery with events such as sleep and wake, installs, USB devices and alerts.\n- Sleep and battery history: what woke the Mac overnight and which apps used the battery.\n- USB history and new login items and background tasks.\n- Diagnose, which explains likely causes of a slowdown.\n- Storage and app clean-up tools that list every file before it moves to the Trash.\n- Live Dock, an overlay that shows which Dock apps are busy.\n- Developer tools: running projects, runtimes and package checks, plus a record of what AI coding agent sessions changed.\n\n## Where it fits\n\nFor people who want to know what happened on their Mac while they were away, and for developers who run many local tools. It sits alongside system monitors such as Stats; the difference is the stored history and the explanations.\n\n## Privacy and requirements\n\nAccording to the developer, the app has no account, no analytics and no telemetry, and its privacy page lists every network request the app can make. Requires macOS 15 or later on Apple silicon. Distributed directly as a notarized Developer ID app, and through Homebrew.\n\n## Pricing\n\nPaid, one-time purchase with a 5-day refund. No subscription.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "One-time purchase, no subscription; 5-day refund.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "system-monitoring",
+    "developer-tools",
+    "storage-cleanup"
+  ],
+  "relatedAppSlugs": ["stats"],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://iknowmymac.com/press/iknowmymac-icon-1024.png",
+      "altText": "iKnowMyMac application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://iknowmymac.com/whats-new/1.8/timeline-dark.png",
+      "altText": "iKnowMyMac timeline showing CPU and memory history with events"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://iknowmymac.com/whats-new/1.9.0/live-dock-dark.png",
+        "altText": "iKnowMyMac Live Dock overlay on the macOS Dock"
+      },
+      {
+        "sourceUrl": "https://iknowmymac.com/whats-new/1.8.5/year-of-history-dark.png",
+        "altText": "iKnowMyMac long-range history view"
+      }
+    ]
+  }
+}
