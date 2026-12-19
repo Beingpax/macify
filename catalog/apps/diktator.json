@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Diktator!",
+  "slug": "diktator",
+  "websiteUrl": "https://diktator.app/download",
+  "tagline": "Dictate and translate on your Mac with on-device speech recognition.",
+  "description": "Diktator! turns speech into editable text on a Mac. In the direct edition, a configurable key starts and stops recording and can insert the result in a compatible text field after setup.\n\n## Features\n\n- Dictate into documents, messages and other text fields.\n- Choose a local speech model and use supported dictation and translation languages.\n- Review transcriptions and listen to saved recordings in the app.\n\n## Privacy and requirements\n\nSpeech recognition runs on the Mac after downloading a model. Notes stay on the device by default; optional iCloud Notes sync can include original recordings. The signed, Apple-notarized direct download requires Apple silicon and macOS 26 or later. To insert text in other apps, enable the option and grant macOS Accessibility permission.\n\n## Pricing\n\nFree dictation has no word or time quota. Optional Pro is a one-time purchase with additional models and text-processing options. See [current website license plans](https://diktator.app/pro).",
+  "pricingType": "freemium",
+  "billingType": "one_time",
+  "pricingDetails": "Free dictation; optional one-time Pro purchase.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "ai",
+    "dictation"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://diktator.app/assets/diktator-icon.png",
+      "altText": "Diktator! application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://diktator.app/assets/diktator-window-direct.png",
+      "altText": "Diktator! direct Mac application window"
+    },
+    "screenshots": []
+  }
+}
