@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "Plan Shelf",
+  "slug": "plan-shelf",
+  "websiteUrl": "https://planshelf.app/r/macify",
+  "tagline": "A floating task list for Mac that sits next to your AI coding agents and keeps your plan in sight.",
+  "description": "Plan Shelf is a small Mac app for people who work with AI coding agents. It floats next to your terminal and editor and holds your plan as a task list. Agents can read the same list, tick items off, suggest new tasks and leave a note where they stopped.\n\nSelect a list in a terminal, a chat or a browser and press ⌃⌥C to turn each line into a task. Press ⌃⌥N to paste the next task into the agent's prompt. Terminal and iTerm2 tabs each get their own plan, and the shelf switches as you move between them.\n\n## Features\n\n- A separate plan for each terminal tab or window, so several projects don't get mixed up.\n- A strip that lists the chats that have finished and are waiting for you.\n- Task descriptions in Markdown, with tables, diagrams and screenshots.\n- Read-only links to share a task.\n- Works with Claude Code, Codex, Cursor, Copilot, OpenCode, Zed, Orca and other apps that support MCP.\n\n## Where it fits\n\nIt suits developers who run more than one agent and lose track of what each one was doing. It is a personal list, not a team tracker. There is no iPhone, iPad or Windows version and no sync between Macs. In Cursor and VS Code a plan belongs to the project. Inside Ghostty with tmux, all tmux sessions share one plan.\n\n## Privacy and requirements\n\nThe developer says plans stay on your Mac and no account is needed. The app sends anonymous usage counts, without task text, and you can turn them off. A task you share by link is uploaded to planshelf.app. Requires macOS 14 or newer, Apple silicon or Intel. It asks for Accessibility access to read selected text and paste tasks.\n\n## Pricing\n\nFree. The source code is not public.",
+  "pricingType": "free",
+  "billingType": null,
+  "pricingDetails": "Free, no account needed.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "developer-tools",
+    "task-management",
+    "ai",
+    "productivity"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://raw.githubusercontent.com/hoffiez/plan-shelf-plugin/HEAD/.claude-plugin/icon.png",
+      "altText": "Plan Shelf app icon"
+    },
+    "preview": {
+      "sourceUrl": "https://planshelf.app/video/plan-shelf-demo-tabs.jpg",
+      "altText": "Plan Shelf showing a release task list next to an iTerm2 window running an AI coding agent"
+    },
+    "screenshots": []
+  }
+}
