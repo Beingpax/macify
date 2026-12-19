@@ -1,0 +1,43 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Have You Rested?",
+  "slug": "have-you-rested",
+  "websiteUrl": "https://have-you-rested.rolia.ee/",
+  "tagline": "Get a 15-second warning before each eye break and optionally pause the countdown when you look back.",
+  "description": "Have You Rested? puts an eye-break timer in the Mac menu bar. A 15-second warning gives you time to finish a sentence. When the break starts, the app asks you to look at something about 20 feet away for 20 seconds.\n\n## How breaks work\n\n- The free timer runs every 20 minutes, with separate reminders to blink and check your posture.\n- Pause reminders from the menu bar during a meeting.\n- Pro lets you change the interval and duration. It also offers an optional camera check. If you look back at the screen to read a message, the countdown pauses until you look away again.\n\n## Where it fits\n\nThe free schedule suits people who want a regular prompt while writing, reading or coding. The camera check estimates which way you’re looking. It can mistake a glance at a second monitor for a break and cannot measure how far away you focus.\n\n## Privacy and requirements\n\nRequires macOS 13 or later on Apple silicon. The timer works without an account or camera permission. Camera features require the built-in camera. In Privacy Mode, the camera stays off during ordinary work.\n\nAccording to the developer, Apple Vision processes frames locally and the app discards them immediately. The direct edition sends a one-way device hash for trial and license checks. Restoring a purchase also sends the purchase email.\n\n## Pricing\n\nThe basic timer is free. Pro costs US$2.99 per month, US$19.99 per year or US$29.99 as a one-time purchase. The direct download includes a five-day Pro trial without a payment card. Mac App Store trial terms differ.",
+  "pricingType": "freemium",
+  "billingType": "subscription",
+  "pricingDetails": "Free timer. Optional Pro costs US$2.99 monthly, US$19.99 yearly or US$29.99 for a lifetime license.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "screen-wellbeing",
+    "productivity"
+  ],
+  "relatedAppSlugs": [
+    "lookaway"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://have-you-rested.rolia.ee/images/hyr-app-icon-1024.png",
+      "altText": "Have You Rested? application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://have-you-rested.rolia.ee/og-image.png",
+      "altText": "Have You Rested? preview with the green eye logo"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://have-you-rested.rolia.ee/blog/images/camera-free-breaks/en-break-settings.png",
+        "altText": "Eye break settings in Have You Rested? on macOS"
+      },
+      {
+        "sourceUrl": "https://have-you-rested.rolia.ee/blog/images/camera-free-breaks/en-privacy-mode.png",
+        "altText": "Privacy Mode selected during setup"
+      }
+    ]
+  }
+}
