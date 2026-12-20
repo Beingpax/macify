@@ -1,0 +1,46 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Rig",
+  "slug": "rig",
+  "websiteUrl": "https://userig.app/",
+  "tagline": "Run every service in a local project, and read every log, from one Mac app.",
+  "description": "Rig is a local development process manager for macOS. A web project is never one program: it is the site, an API, a database and often a background worker. Rig reads the scripts and configuration already in the repository, such as package.json scripts, a Procfile, artisan commands or a docker-compose file, names every service it finds, and starts them in the order they depend on each other.\n\nEach project gets one window: what is running, what needs attention, which ports are taken and which machines are online. Logs from every service land in a single colour-tagged stream, so a failing worker is a line you can read rather than a terminal tab you forgot about. When a process dies, Rig frees the port it was holding and restarts only the service that failed.\n\n## Features\n\n- Detect the services in a project from the files it already has, then start them together in dependency order.\n- Collect logs from every service into one stream, tagged by service.\n- Show running projects, stuck ports and services that need attention on a single overview board.\n- Restart a crashed service on its own and free the port it left behind.\n- Run a local MCP hub so assistants such as Claude Code, Cursor, Codex, Windsurf and VS Code can read what is actually running and see the errors, with changes waiting for confirmation.\n- Link your own machines over Mesh to see another Mac or Linux box, wake it, view its screen and move a live project between machines.\n- Work the same way on Mac, Windows and Linux builds of the app.\n\n## Where it fits\n\nRig suits developers who keep several local services running at once and lose time starting, watching and restarting them by hand. It overlaps with terminal multiplexers and single-purpose process runners, and its difference is that it discovers the project's own services instead of asking for a new configuration file.\n\nIt is a desktop app rather than a menu bar utility: the menu bar icon is a shortcut to the same window. Everything that runs on your own machine works offline.\n\n## Privacy and requirements\n\nRig requires macOS 13 Ventura or later on Apple silicon or Intel Macs; the developer states the Mac build is notarised by Apple. Local process management, logs, ports and the MCP hub run on the machine, and the developer states source code stays local. Mesh, the linked-machines feature, relays traffic between your own machines, and the paid Duke features send work to Rig's servers. A Rig account is needed for Mesh and for server features, not for local process management.\n\n## Pricing\n\nEverything that runs on your own computer is free. Pro is $15 per month and adds Mesh between up to five machines and Duke minutes; Team is $25 per seat per month with pooled machines and admin controls; Agency adds client access, white-label domains and more Duke minutes.",
+  "pricingType": "freemium",
+  "billingType": "subscription",
+  "pricingDetails": "Free for local use; Pro $15/month, Team $25/seat/month, annual options available.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "developer-tools",
+    "productivity",
+    "menu-bar-utilities"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://rig-launch-kit.vercel.app/assets/img/icon-512.png",
+      "altText": "Rig application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://rig-launch-kit.vercel.app/assets/img/overview.webp",
+      "altText": "Rig overview window showing running projects, machines and resources"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://rig-launch-kit.vercel.app/assets/img/project.webp",
+        "altText": "Rig project view listing every service in a local project"
+      },
+      {
+        "sourceUrl": "https://rig-launch-kit.vercel.app/assets/img/crash-from-logs.webp",
+        "altText": "Rig showing a crashed service and the log line that explains it"
+      },
+      {
+        "sourceUrl": "https://rig-launch-kit.vercel.app/assets/img/machines.webp",
+        "altText": "Rig machines view with a linked Linux server on Mesh"
+      }
+    ]
+  }
+}
