@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Headroom for Mac",
+  "slug": "headroom-for-mac",
+  "websiteUrl": "https://headroomapp.shop/?ref=macify",
+  "tagline": "See what is filling a developer's Mac, from Xcode data to AI agent worktrees, and clear it safely.",
+  "description": "Headroom for Mac finds what is filling a Mac's disk and explains each item before anything is removed. It is built for people who write software on their Mac: besides the usual caches and logs, it looks for Xcode build files, old simulator runtimes, node_modules in projects nobody has opened for weeks, and the spare project copies (git worktrees) that AI coding agents leave behind.\n\nA scan is free and lists what it found with sizes. Agent worktrees are offered for removal only when nothing in them is unsaved or unmerged; the rest are listed with their size so you can decide.\n\nIt is not related to the open-source projects that are also called Headroom.\n\n## Features\n\n- Clean caches, logs, Xcode DerivedData, old simulator runtimes and stale node_modules.\n- Find leftover AI agent worktrees and see which still hold unsaved or unmerged work.\n- Find byte-identical duplicates and large files you have not opened.\n- Browse a disk map to see where the space went.\n- See which apps are using memory now, with a \"Why is my Mac slow?\" check.\n- List login and launch items, and keep seven days of speed and battery history.\n\n## Where it fits\n\nIt suits developers whose disk keeps filling up with build output and agent leftovers that general cleaners do not name. If you only want a visual map of a disk, a dedicated disk map app covers more kinds of volume. Headroom for Mac is closed source, and the free version finds things but does not remove them.\n\n## Privacy and requirements\n\nRequires macOS 14 or later on Apple silicon. The app is signed and notarised by Apple. The developer says files never leave the Mac. The app contacts Polar to check a licence key, and the direct download sends a few anonymous usage events (for example, that a scan finished and how much space it found) under a random ID; this is described on the privacy page. No account is needed.\n\n## Pricing\n\nScanning is free. Fixing what it finds costs $19 once, for up to 3 Macs. All sales are final, so try the free scan first.",
+  "pricingType": "freemium",
+  "billingType": "one_time",
+  "pricingDetails": "Free scan; $19 one-time licence for up to 3 Macs",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "storage-cleanup"
+  ],
+  "relatedAppSlugs": [
+    "daisydisk",
+    "mole",
+    "pearcleaner"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://headroomapp.shop/icon-512.png",
+      "altText": "Headroom for Mac application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://headroomapp.shop/shots/overview-1800.webp",
+      "altText": "Headroom for Mac overview screen"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://headroomapp.shop/shots/clean-1800.webp",
+        "altText": "Headroom for Mac Clean tab listing caches and developer leftovers with sizes"
+      },
+      {
+        "sourceUrl": "https://headroomapp.shop/shots/space-1800.webp",
+        "altText": "Headroom for Mac disk map showing where storage is used"
+      },
+      {
+        "sourceUrl": "https://headroomapp.shop/shots/duplicates-1800.webp",
+        "altText": "Headroom for Mac duplicate files view"
+      },
+      {
+        "sourceUrl": "https://headroomapp.shop/shots/speed-1800.webp",
+        "altText": "Headroom for Mac speed and memory view"
+      }
+    ]
+  }
+}
