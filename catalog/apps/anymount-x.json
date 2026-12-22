@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "AnyMount X",
+  "slug": "anymount-x",
+  "websiteUrl": "https://1dot.ai/anymountx",
+  "tagline": "All your cloud storage, right in Finder.",
+  "description": "AnyMount X mounts cloud storage, object storage and your own servers as locations in Finder. It is built on Apple's File Provider API, so it needs no kernel extension or third-party driver, and runs as a Dock and menu bar app.\n\nFiles appear in Finder straight away but download only when opened, and Spotlight can find files by name before they are downloaded.\n\n## Features\n\n- **17 services and protocols:** Google Drive (including Shared Drives and Shared with me), OneDrive and SharePoint, Dropbox, Box, pCloud, MEGA, Amazon S3 and S3-compatible storage (Cloudflare R2, Wasabi, DigitalOcean Spaces, MinIO), Backblaze B2, Azure Blob Storage, Google Cloud Storage, OpenStack Swift, SFTP, FTP/FTPS, SMB, WebDAV, Nextcloud and ownCloud.\n- **Downloads on demand:** Keep Downloaded for offline use, Remove Download to free space, a cache size limit and Free Up Space.\n- **Finder integration:** thumbnails and Quick Look without downloading the whole file, Copy Link, Refresh, and per-connection Spotlight search.\n- **Encrypted folders** on any connection, in the AnyCrypt Vault or rclone crypt formats; contents and file names are encrypted on the Mac before upload.\n- **Tasks:** copy or mirror between connections or a local folder, by hand or hourly, daily or weekly, with a preview and run history. Move to Cloud uploads a folder's files after a set time and removes them from the Mac once they are safely stored.\n- Conflicting edits keep both versions, and transfers show live progress and plain-language errors in an Activity window.\n- Pause syncing for everything or one connection, and set upload and download bandwidth limits.\n- Import connections from Cyberduck, Mountain Duck or an rclone config, and share connection profiles with a team as an .anymountx file.\n- Built-in command line tool with status, remotes, mount, unmount and ls.\n- Available in 18 languages.\n\n## Where it fits\n\nAnyMount X suits people who use several cloud services, buckets or servers and want them all in Finder from one app instead of separate sync clients. It is in the same space as Mountain Duck and CloudMounter. File transfers run on the open-source rclone engine. A Windows version is on the roadmap.\n\n## Privacy and requirements\n\nThe developer says connection details are encrypted on the Mac with a key kept in the login Keychain, cloud services sign in on the provider's own page, files and tokens are never sent to 1dot.ai, and the app collects no analytics; the only calls home are the license check, the price list and the update check. Encrypted-folder passwords cannot be recovered. Requires macOS 14 Sonoma or later on Apple Silicon or Intel. Distributed as a notarized direct download with in-app updates.\n\n## Pricing\n\nPaid, one-time purchase. A 14-day free trial needs no account or card. A lifetime license is $29 at the current launch price (regular price $49) for one Mac at a time, with no subscription.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "14-day free trial, then $29 one-time lifetime licence (launch price; regular $49).",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "file-management",
+    "file-transfer"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://1dot.ai/anymountx/icon-512.webp",
+      "altText": "AnyMount X application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://1dot.ai/anymountx/screenshots/anymountx-connections-google-drive-s3-sftp-nextcloud.webp",
+      "altText": "AnyMount X Connections tab listing an S3 bucket, an SFTP NAS, Google Drive, Nextcloud, encrypted folders and Dropbox, each with a Finder status and an on/off switch"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://1dot.ai/anymountx/screenshots/anymountx-scheduled-sync-tasks.webp",
+        "altText": "AnyMount X Tasks tab with scheduled copy and mirror tasks between a Mac, a NAS and Google Drive"
+      },
+      {
+        "sourceUrl": "https://1dot.ai/anymountx/screenshots/anymountx-settings-finder-access-bandwidth-limit.webp",
+        "altText": "AnyMount X General settings with Open at login, Finder access and a bandwidth limit"
+      },
+      {
+        "sourceUrl": "https://1dot.ai/anymountx/screenshots/anymountx-menu-bar-pause-syncing.webp",
+        "altText": "AnyMount X menu bar menu with Pause Syncing, connections, Activity and Settings"
+      }
+    ]
+  }
+}
