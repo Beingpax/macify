@@ -1,0 +1,29 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "Take Dictation",
+  "slug": "take-dictation",
+  "websiteUrl": "https://takedictation.com/",
+  "tagline": "Fast, private dictation. Your words where you want them on your Mac.",
+  "description": "Hold a key, say what you mean, and let go. Take Dictation puts the words where you were already typing, in apps like Mail, Notes, and Messages.\n\n## Features\n\n- Use a hold-to-talk key or tap to start and stop.\n- Let fixed rules remove fillers and add punctuation without a chatbot rewriting your words.\n- Teach My Words a name or spelling the Mac keeps locally.\n\n## Where it fits\n\nIt is for people who write their way through the workday and want to dictate email, notes, and documents with a short pause between speaking and getting their words at the cursor.\n\n## Privacy and requirements\n\nDictation audio and transcripts stay on your Mac. No account is needed. Take Dictation requires an Apple silicon Mac running macOS 26 or later and supports English dictation.\n\n## Pricing\n\n14-day trial with no card required. $9 USD monthly for one Mac. Lifetime covers up to three Macs and costs $29 through Dec. 31, 2026, $39 from Jan. 1, 2027, and $49 from Feb. 1, 2027.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "14-day trial with no card required. $9 USD monthly for one Mac. Lifetime covers up to three Macs and costs $29 through Dec. 31, 2026, $39 from Jan. 1, 2027, and $49 from Feb. 1, 2027.",
+  "sourceType": "closed_source",
+  "youtubeUrl": "https://www.youtube.com/watch?v=3FsHfL_pa1Q",
+  "categories": [
+    "dictation",
+    "productivity"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://takedictation.com/app-icon.png",
+      "altText": "Take Dictation app icon"
+    },
+    "preview": {
+      "sourceUrl": "https://takedictation.com/og.png",
+      "altText": "Take Dictation official product artwork"
+    },
+    "screenshots": []
+  }
+}
