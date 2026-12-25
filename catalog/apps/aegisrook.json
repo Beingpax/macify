@@ -1,0 +1,49 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Aegisrook",
+  "slug": "aegisrook",
+  "websiteUrl": "https://aegisrook.com/",
+  "tagline": "See which apps run, connect to the internet and use your camera or microphone, with a firewall and clear alerts.",
+  "description": "Aegisrook is a security application for macOS that brings visibility and protection into a single, clear interface. It monitors running processes and login items and identifies the developer behind each one, tracks which applications connect to the internet and where, and notifies you when the camera or microphone is activated or an application gains access to your screen, keyboard or files.\n\nEvery alert is rated by severity and includes a recommended action. Alerts can be set to Quiet, with routine events consolidated into a daily summary, or Detailed, with each event presented for review.\n\n## Features\n\n- Application firewall that asks before an app connects to the internet.\n- Camera and microphone alerts that name the app using them.\n- A review of running apps, login items and background items, with the developer of each.\n- Ransomware Guard, which watches your personal folders.\n- Malware scanning based on Apple's XProtect rules.\n- Wi-Fi and VPN checks.\n- Away Mode, which can sound an alarm, take a photo and alert your phone if someone opens your Mac.\n- On-demand checks of files and websites.\n\n## Where it fits\n\nAegisrook suits people who want one app for network, privacy and startup monitoring instead of a separate utility for each. It is an active monitor, so it needs several macOS permissions to work fully, and the firewall asks questions while it learns which apps you trust.\n\n## Privacy and requirements\n\nAegisrook requires macOS 14 or later and runs on Apple silicon and Intel. No account is needed. The developer states that alerts, history and settings stay on your Mac, and that the app contacts its licence server once a day to check the licence. Optional features such as VirusTotal lookups and phone alerts use outside services only when you turn them on or use them. The optional Advanced Detection module is built on Apple's Endpoint Security framework.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "US$29 one-time purchase for up to two Macs. 7-day free trial with every feature, no account or card needed.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "security",
+    "system-monitoring"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://aegisrook.com/img/icon-512.png",
+      "altText": "Aegisrook application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://aegisrook.com/img/screens/hero-overview.webp",
+      "altText": "Aegisrook Overview window showing the status of each protection"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://aegisrook.com/img/screens/hero-firewall.webp",
+        "altText": "Aegisrook firewall asking whether an app may connect to the internet"
+      },
+      {
+        "sourceUrl": "https://aegisrook.com/img/screens/hero-permissions.webp",
+        "altText": "Recent app permission requests in Aegisrook"
+      },
+      {
+        "sourceUrl": "https://aegisrook.com/img/screens/camera-mic.webp",
+        "altText": "Camera and microphone history in Aegisrook"
+      },
+      {
+        "sourceUrl": "https://aegisrook.com/img/screens/away-mode.webp",
+        "altText": "Away Mode settings in Aegisrook"
+      }
+    ]
+  }
+}
