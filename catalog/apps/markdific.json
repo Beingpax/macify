@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Markdific",
+  "slug": "markdific",
+  "websiteUrl": "https://markdific.com/",
+  "tagline": "A Markdown viewer and editor to open, read, edit and export .md files",
+  "description": "Markdific is a Markdown viewer and editor for Mac. It opens .md files directly as formatted documents, with no library to import into and no workspace to set up.\n\nUse it to read README files and documentation, edit notes, and prepare Markdown documents to share.\n\n## Features\n\n- Read tables, syntax-highlighted code, LaTeX math, Mermaid diagrams and images in a formatted document.\n- Edit directly in the formatted document, in Markdown source, or in split view with a live preview beside the source.\n- Preview a Markdown file in Finder with Quick Look by selecting it and pressing the Space bar.\n- Keep several files open in tabs or separate windows, and move between sections with the outline sidebar.\n- Export to PDF, Word or HTML, with options for paper size, margins, page numbers and a contents page in PDF.\n- Choose from several themes and fonts, or open a document full screen in presentation mode.\n\n## Where it fits\n\nMarkdific works on individual files. It suits people who receive or write .md files and want to read, edit and export them. It is not a notes database: there are no backlinks, graph view or plugins, and there is no cloud sync.\n\n## Privacy and requirements\n\nMarkdific requires macOS 11 or later and runs on Apple silicon and Intel Macs. Documents stay on your computer: the app does not upload, store or send the contents of your Markdown files.\n\n## Pricing\n\nReading Markdown files is free. Editing, saving and export are Premium features, available during a free trial and then with a one-time purchase.",
+  "pricingType": "freemium",
+  "billingType": "one_time",
+  "pricingDetails": "Free viewer with a 14-day trial of Premium. Premium is $14.99, one-time purchase.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "notes-writing",
+    "text-utilities",
+    "developer-tools"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://markdific.com/assets/favicon-markdific-ti.png",
+      "altText": "Markdific application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://markdific.com/assets/home-v2/hero8-live-2000.webp",
+      "altText": "Markdific showing a Markdown file as a formatted document, with open files and an outline in the sidebar"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://markdific.com/assets/home-v2/hero8-split-2000.webp",
+        "altText": "Markdific split view with Markdown source on the left and the live preview on the right"
+      },
+      {
+        "sourceUrl": "https://markdific.com/assets/home-v2/hero8-pdf16-2000.webp",
+        "altText": "Markdific PDF export window with paper size, layout and margin options beside a page preview"
+      },
+      {
+        "sourceUrl": "https://markdific.com/assets/home-v2/hero8-dark-2000.webp",
+        "altText": "Markdific showing a Markdown document in the Dark theme"
+      }
+    ]
+  }
+}
