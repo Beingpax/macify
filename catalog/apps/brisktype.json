@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "BriskType",
+  "slug": "brisktype",
+  "websiteUrl": "https://brisktype.com/",
+  "tagline": "Offline grammar checker and Grammarly alternative that fixes your writing in any Mac app.",
+  "description": "BriskType is an offline grammar checker for Mac. It fixes grammar and spelling as you write in Pages, Mail, Notes, Messages and other standard Mac text fields, using an AI model that runs on the Mac itself instead of a cloud service.\n\nSelect text and double-tap Option to correct it in place, or accept grey autocomplete suggestions with Tab as you type. It suits people who write in English as a second language and anyone whose work can't go through a cloud writing tool.\n\n## Features\n\n- Grammar and spelling fixes in English, plus German, French, Spanish, Portuguese, Italian, Chinese (Simplified), Japanese, Russian, Ukrainian, Hindi, Vietnamese and Swedish in beta.\n- AI autocomplete that finishes sentences as you type (English only).\n- 215 ready-made text snippets, plus your own.\n- Works with Wi-Fi off after a one-time model download.\n\n## Where it fits\n\nBriskType is an alternative to Grammarly and LanguageTool for people who want corrections without sending text to a server. Its tradeoff is hardware: the on-device model needs an Apple Silicon Mac, and autocomplete covers English only.\n\n## Privacy and requirements\n\nThe developer states that text is processed on the Mac and never sent to a server, that there is no account and no telemetry, and that password fields are skipped. The only network calls are the one-time model download and a one-time license check. It needs an Apple Silicon Mac (M1 or later) with macOS 14 or later, and Accessibility permission to read and replace text.\n\n## Pricing\n\nBriskType is a paid app: $39 as a one-time purchase, or a 7-day trial (card required) followed by $4.99 a month.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "$39 one-time purchase, or a 7-day trial (card required) then $4.99 a month.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "ai",
+    "text-utilities"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://brisktype.com/apple-touch-icon.png",
+      "altText": "BriskType application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://brisktype.com/og-image.png",
+      "altText": "BriskType, a private AI writing assistant for Mac"
+    },
+    "screenshots": []
+  }
+}
