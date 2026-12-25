@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Notch Design",
+  "slug": "notch-design",
+  "websiteUrl": "https://notchdesign.app/?ref=macify",
+  "tagline": "Hair, flames and live rings for your MacBook's notch.",
+  "description": "Notch Design decorates the black camera notch on a MacBook. Pick a design and hair, flames, a moustache or bat wings grow out of it, drawn in the same black as the notch so they look attached to the hardware.\n\nThe practical part is the Live Rings, thin rings that run along the edge of the notch. One drains during a focus session, one fills as you complete Apple Reminders, and one shows battery charge. Hovering over the notch opens a small dock with music, calendar, reminders and a file shelf.\n\n## Features\n\n- Choose from 25 designs that are sized to your Mac's notch.\n- Track a focus timer of 1 to 180 minutes, Apple Reminders progress and battery charge as rings around the notch.\n- With Pro, run up to four live styles at once, each in its own lane. The set of 16 includes six music visualizers.\n- Hover over the notch to open the Notch Dock, with Apple Music and Spotify controls, upcoming calendar events, reminders, a focus timer and a camera mirror.\n- Drag a file toward the notch to open a shelf, then send it by AirDrop or drag it back out later.\n- Use it on the new MacBook Pro with the Dynamic Island, where designs wrap around the island, or on a Mac without a notch, where the app draws a virtual one.\n\n## Where it fits\n\nNotch Design suits people who want the notch to look like something and also want a timer or battery level they can read at a glance. It has no volume or brightness HUD, message notifications, clipboard history or Lock Screen widgets, so people who want those should look at Alcove, DynamicLake or Droppy. The dock can be switched off for anyone who already uses another notch app and only wants the designs.\n\n## Privacy and requirements\n\nNotch Design requires macOS 14 or later and a Mac with Apple silicon. No account is needed. The developer states that settings, tasks and focus sessions stay on the Mac, and that audio for the visualizers and video for the mirror are never recorded or uploaded. The app sends one anonymous usage count a day, which can be turned off in Settings. Calendar, reminders, music control, the mirror and the visualizers each ask for the matching macOS permission.\n\n## Pricing\n\nThe free version includes 7 designs, the focus, reminders and battery rings, and the whole Notch Dock. Pro is a one-time $19.99 purchase that unlocks all 25 designs and 16 live styles. The first 100 buyers pay $4.99.",
+  "pricingType": "freemium",
+  "billingType": "one_time",
+  "pricingDetails": "Free version; Pro is a one-time $19.99 purchase ($4.99 for the first 100 buyers).",
+  "sourceType": "closed_source",
+  "youtubeUrl": "https://www.youtube.com/watch?v=rIi48tzV9PE",
+  "categories": [
+    "notch-utilities",
+    "customization"
+  ],
+  "relatedAppSlugs": [
+    "alcove",
+    "dynamiclake",
+    "droppy"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://notchdesign.app/assets/notch-design-icon-512.png",
+      "altText": "Notch Design application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://notchdesign.app/assets/social-preview.png",
+      "altText": "Notch Design preview showing a decorated MacBook notch"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://notchdesign.app/assets/rings/ring-stack-trio.png",
+        "altText": "Three Live Rings stacked around the notch"
+      }
+    ]
+  }
+}
