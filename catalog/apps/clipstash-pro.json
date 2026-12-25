@@ -1,0 +1,42 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "ClipStash Pro",
+  "slug": "clipstash-pro",
+  "websiteUrl": "https://kikuai.dev/apps/clipstash/",
+  "tagline": "Turn selected items from your Mac clipboard into a Markdown file.",
+  "description": "ClipStash Pro keeps a searchable clipboard history in the Mac menu bar. When copying passages from several articles, you can check only the excerpts you need and export them together to a Markdown file.\n\n## Building a reading note\n\nCopy the passages with the app running. Find them by a phrase or filter by source app. You can pin a quote for later or select several results to export. For a plain text file, the Export tab in Settings lets you choose a group such as pinned items or a source app.\n\n## Local history\n\nHistory stays on the Mac. Image capture is optional. You can exclude specific apps and clear the history. Pinned items remain until you remove them, so avoid pinning sensitive text.\n\nThe [Mac App Store version](https://apps.apple.com/us/app/clipstash-pro/id6756281955) is free and requires macOS 14 or later. The [source code](https://github.com/kiku-jw/ClipStash) is available under AGPL-3.0.",
+  "pricingType": "free",
+  "billingType": null,
+  "pricingDetails": "Free on the Mac App Store.",
+  "sourceType": "open_source",
+  "youtubeUrl": null,
+  "categories": [
+    "clipboard-managers",
+    "menu-bar-utilities",
+    "productivity"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://kikuai.dev/media/apps/clipstash-icon.png",
+      "altText": "ClipStash Pro app icon"
+    },
+    "preview": {
+      "sourceUrl": "https://kikuai.dev/media/apps/clipstash.jpg",
+      "altText": "ClipStash Pro showing a searchable list of earlier clipboard items"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://kikuai.dev/media/apps/clipstash-screen1.jpg",
+        "altText": "Menu bar clipboard history with notes and links in the All list"
+      },
+      {
+        "sourceUrl": "https://kikuai.dev/media/apps/clipstash-screen2.jpg",
+        "altText": "A search for “design” narrows the clipboard to a matching link"
+      }
+    ]
+  }
+}
