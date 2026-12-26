@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Zoosh",
+  "slug": "zoosh",
+  "websiteUrl": "https://turbograffix.com/labs/zoosh/",
+  "tagline": "Trade your own brokerage account with your watchlist, the chart and the trade ticket on one screen.",
+  "description": "Zoosh is a native Mac app for trading your own brokerage account. It puts your watchlist, the chart and the trade ticket on one screen, connects through your broker's official API, and sends the orders you place.\n\nThe same screen has two modes. Easy uses plain words and asks one question at a time. Expert has candlestick charts and the full order ticket. Zoosh starts on a Practice account with $25,000 of pretend money, and real money stays off until you turn it on.\n\n## Features\n\n- Switch between Easy and Expert with ⌘1 and ⌘2. The wording and the chart change; nothing about your account does.\n- Set a sell price and a stop with the trade, then drag them as lines on the chart.\n- Read Expert charts with 47 studies and patterns, and trade stocks and options with market, limit, stop and stop limit orders.\n- See exactly what will be sent with Check it first. Nothing goes to your broker until you press Do it.\n- Set your own limits: the most in one trade, and a day's loss that stops new trades until tomorrow.\n- Review your trade history by day, stock and holding time, with a CSV export.\n- Lock the app with Touch ID or your Mac password.\n\n## Where it fits\n\nZoosh is for individuals who trade their own account on a Mac and want one screen for it. Easy is aimed at newer traders and Expert at people who want the full ticket. It gives no investment advice, recommendations or signals.\n\nBroker support is the main tradeoff. Alpaca works today with paper and live accounts. Charles Schwab is built and waiting on Schwab's approval, and more brokers are planned. Some features, including exits your broker can't hold, need Zoosh open, your Mac awake and an internet connection.\n\nTrading involves risk. Selling short or trading on margin can lose more than you put in, and options can lose everything you paid for them.\n\n## Privacy and requirements\n\nThe developer says Zoosh has no server: balances, orders, history and the watchlist are stored on your Mac, and the app talks straight to your broker. Broker sign-ins stay in the macOS Keychain. News headlines come from Yahoo Finance's public feed for the symbols you follow. The app has no analytics, tracking or ads.\n\nZoosh requires macOS 14 or later on Apple silicon or Intel, and is signed and notarised by Apple. The Practice account needs no sign-up. The app is in English and trades U.S. markets.\n\n## Pricing\n\nZoosh is free, and every new copy starts with 14 days of Zoosh Pro with no card. After that, Zoosh Free covers Practice, paper accounts and trading by hand with no time limit. Zoosh Pro costs $20 a month, $200 a year or $500 once. It adds more than one open Bounce or Multiplier trade (two of the app's trade types) on real money, more than one account, and stats beyond the last 30 days. Your broker's own fees are separate.",
+  "pricingType": "freemium",
+  "billingType": "subscription",
+  "pricingDetails": "Free plan with no time limit. Zoosh Pro is $20 a month, $200 a year or $500 once, with a 14-day trial and no card.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "personal-finance"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://turbograffix.com/labs/zoosh/img/icon.png",
+      "altText": "Zoosh application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://turbograffix.com/labs/zoosh/img/easy.webp",
+      "altText": "Zoosh in Easy mode on its Practice account, with a watchlist, Apple's price chart and the Make a trade ticket"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://turbograffix.com/labs/zoosh/img/expert.webp",
+        "altText": "Zoosh in Expert mode, with a watchlist, a candlestick chart with a MACD study and the full order ticket"
+      },
+      {
+        "sourceUrl": "https://turbograffix.com/labs/zoosh/img/chart-expert.webp",
+        "altText": "The Expert chart in Zoosh, showing Apple as candles with patterns marked and a MACD study below"
+      }
+    ]
+  }
+}
