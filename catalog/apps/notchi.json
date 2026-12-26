@@ -1,0 +1,33 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Notchi",
+  "slug": "notchi",
+  "websiteUrl": "https://notch.website/",
+  "tagline": "Your personal AI in the Mac notch and menu bar.",
+  "description": "Notchi is a local-first personal AI that lives in the Mac notch and menu bar. It keeps memory, files, and tools on your Mac, works with your own AI subscriptions or local models, and can act across your apps and the web with your approval.\n\n## Features\n\n- Chat from the notch or menu bar without switching apps.\n- Keep memory and files local-first, under your control.\n- Connect your own AI subscriptions or run local models.\n- Let it act across apps and the web, with approval before it acts.\n\n## Requirements\n\nmacOS 14 or later. MIT open source: https://github.com/cyrus-cai/notchi\n\n## Pricing\n\nDownload and claim by December 31, 2026 to keep Notchi free forever. After that, it is a one-time $19 purchase with a 7-day trial. No code needed.",
+  "pricingType": "paid",
+  "billing": "one_time",
+  "pricingDetails": "$19 one-time after Dec 31, 2026 (7-day trial); free forever if you download and claim by Dec 31, 2026. No code needed.",
+  "sourceType": "open_source",
+  "youtubeUrl": null,
+  "categories": [
+    "ai",
+    "notch-utilities",
+    "productivity"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://notch.website/icon.png",
+      "altText": "Notchi application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://notch.website/og-image.png",
+      "altText": "Notchi personal AI in the Mac notch"
+    }
+  },
+  "status": "published"
+}
