@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "AudioSmith",
+  "slug": "audiosmith",
+  "websiteUrl": "https://actnow.dev/audiosmith",
+  "tagline": "Make speech, cloned voices, audiobooks and dubs with models that run on your Mac.",
+  "description": "AudioSmith is an open-source voice studio for Apple silicon Macs. It covers text to speech, voice cloning and design, multi-voice stories, audiobooks, video dubbing, transcription, voice isolation and dictation, with speech models that run on the Mac through MLX.\n\nWork starts from one box on the Home page: type or paste a script, drop in a recording, a video or an ebook, and the matching tool opens. Results are kept as takes and projects, and a result can be passed on to the next tool.\n\n## Features\n\n- Turn a script into speech with a choice of local models, and add pauses, pace, emphasis and one-off pronunciations with simple markup.\n- Clone a voice from a short recording, or design a new one from a written description. References are checked and rated before they are used.\n- Write a story as `Name: line` and cast each character with its own voice.\n- Convert an EPUB, DOCX, Markdown or text file into an M4B audiobook with chapters and a cover.\n- Dub a video into another language, transcribe recordings with speaker labels, and separate voices from music and noise.\n- Let an AI agent drive the app through its MCP server.\n\n## Where it fits\n\nAudioSmith suits people who make narration, audiobooks, podcasts or dubbed videos and would rather not upload scripts and voice recordings to a cloud service such as ElevenLabs.\n\nThe tradeoffs are size and hardware. Models are downloaded separately, larger ones need more memory (the dialogue models ask for 16 GB or 24 GB), and output quality varies by language and model. It does not generate sound effects.\n\n## Privacy and requirements\n\nThe developer says no account or cloud service is required, and that the app works offline once its models are downloaded. AudioSmith requires macOS 15 or later and an Apple silicon Mac. The interface is available in English, Simplified Chinese, Japanese and Spanish.\n\n## Pricing\n\nAudioSmith is free, and its source code is published under the AGPL-3.0 licence.",
+  "pricingType": "free",
+  "billingType": null,
+  "pricingDetails": "Free and open source (AGPL-3.0)",
+  "sourceType": "open_source",
+  "youtubeUrl": null,
+  "categories": [
+    "ai",
+    "transcription",
+    "dictation"
+  ],
+  "relatedAppSlugs": [
+    "macwhisper"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://storage.actnow.dev/www/press/audiosmith/icon-512-b1ed15dbd7.png",
+      "altText": "AudioSmith application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://storage.actnow.dev/www/press/audiosmith/en/hero-93a2ef8bfb.png",
+      "altText": "AudioSmith main window"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://storage.actnow.dev/www/press/audiosmith/en/voices-600b61e1fd.png",
+        "altText": "AudioSmith voice library with voices to filter and play"
+      },
+      {
+        "sourceUrl": "https://storage.actnow.dev/www/press/audiosmith/en/audiobook-1865f46d57.png",
+        "altText": "AudioSmith turning a book into an audiobook with chapters"
+      }
+    ]
+  }
+}
