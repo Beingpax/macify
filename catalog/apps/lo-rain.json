@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Lo-Rain",
+  "slug": "lo-rain",
+  "websiteUrl": "https://lorain.app/",
+  "tagline": "Rain, snow and a live sky for your Mac desktop.",
+  "description": "Lo-Rain is a macOS app by [lo.cafe](https://lo.cafe/) that puts rain, snow and fireflies on the desktop. It brings interactive wallpapers, a sky that follows the Sun, and music into the desktop environment.\n\n## Features\n\n- Choose animated desktop scenes and weather effects.\n- Show a live sky that follows the Sun.\n- Use music alongside the visual effects.\n\n## Requirements\n\nRequires an Apple silicon Mac running macOS 14 or later.\n\n## Pricing\n\nThe developer offers a 48-hour free trial, a US$9.99 lifetime license, or a US$2 monthly subscription.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "48-hour free trial; US$9.99 lifetime or US$2 monthly.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "customization"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://lorain.app/icon.png",
+      "altText": "Lo-Rain app icon"
+    },
+    "preview": {
+      "sourceUrl": "https://lorain.app/og/home.jpg",
+      "altText": "Lo-Rain animated weather on the Mac desktop"
+    },
+    "screenshots": []
+  }
+}
