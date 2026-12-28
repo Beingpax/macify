@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Clementine",
+  "slug": "clementine",
+  "websiteUrl": "https://clementine.email/",
+  "tagline": "Check your calendar while replying in Gmail and turn email requests into tasks.",
+  "description": "Clementine is a Mac mail app for people who use Gmail or Google Workspace. Work and personal accounts can share an inbox. When composing a message, choose which verified address the other person sees.\n\n## Working through a request\n\nIf a client asks for a meeting, check the calendars you select and insert available times into your reply. If there is work to do first, make a task in Reminders or Todoist. It can include the sender, date, available email text and a link back to the conversation. Long messages can be shortened in Todoist.\n\n## Privacy and requirements\n\nSign in with Google on an Intel or Apple silicon Mac running macOS 15 or later. GoldenBerry says the app connects directly to Google and caches downloaded messages on the Mac for offline access. Creating a task sends its notes to the connected task service. AI is optional. Local models need Apple silicon, and cloud models receive the content you send for processing.\n\n## Pricing\n\nTry it for 14 days without a card. A licence for two Macs costs €69.99 once or €39.99 a year at the standard rate. The yearly option renews automatically. Optional cloud AI can cost extra.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "Try it for 14 days without a card. A licence for two Macs costs €69.99 once or €39.99 a year at the standard rate. The yearly option renews automatically. Optional cloud AI can cost extra.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "email-clients",
+    "calendar-scheduling",
+    "task-management"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://clementine.email/email/clementine.png",
+      "altText": "Clementine app icon"
+    },
+    "preview": {
+      "sourceUrl": "https://clementine.email/_astro/sender-address-full.BJAcszhP.png",
+      "altText": "The compose window showing separate Mailbox and From controls for sending from an alias"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://clementine.email/_astro/todo-email-context.B9Fb6TBy.png",
+        "altText": "A task to review a launch brief, with its email context collapsed below the due date"
+      }
+    ]
+  }
+}
