@@ -1,0 +1,36 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Hexis",
+  "slug": "hexis",
+  "websiteUrl": "https://hexis.you/",
+  "tagline": "Write a morning intention and revisit it in the evening, starting from the Mac menu bar.",
+  "description": "Hexis is a guided journal for Mac, iPhone, iPad and Apple Watch. Choose a morning question before work and use the evening review to look back on the day. A separate notebook gives you space to write without prompts.\n\n## Writing on the Mac\n\nOpen the current practice from the menu bar. Move between questions with the keyboard or hide the questions to focus on one column of text. Answers save as you type. Export entries as plain text, Markdown or PDF. You can also save a folder with a separate Markdown file for each entry.\n\n## Privacy and requirements\n\nHexis requires macOS 14 or later on the Mac. GoldenBerry says entries stay on your devices and sync through your private iCloud database when you sign in to iCloud. No separate Hexis account is required. Usage statistics are off by default.\n\n## Pricing\n\nConfirm the free week with Apple for seven days of writing. After that, US$4.99 once keeps writing and editing available across devices. Reading and export stay free. There is no automatic charge.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "Confirm the free week with Apple for seven days of writing. After that, US$4.99 once keeps writing and editing available across devices. Reading and export stay free. There is no automatic charge.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "notes-writing"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://hexis.you/hexis-appicon.png",
+      "altText": "Hexis app icon"
+    },
+    "preview": {
+      "sourceUrl": "https://hexis.you/press/mac-today.png",
+      "altText": "Today in Hexis with a button to begin the evening review and notebooks below"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://hexis.you/press/mac-notebooks.png",
+        "altText": "Morning, Evening and Free Writing notebooks in a row on the Mac"
+      }
+    ]
+  }
+}
