@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "LiveGen",
+  "slug": "livegen",
+  "websiteUrl": "https://livegen.ai/",
+  "tagline": "Send a live face swap from your Mac to OBS in a separate capture window.",
+  "description": "LiveGen lets Mac streamers put a live face swap on screen while keeping their camera controls and chat out of the broadcast.\n\nThe desktop app separates the Studio from a window called LiveGen Output. In OBS, add macOS Screen Capture, choose Window and select LiveGen Output. You can keep a game or chat window in front of it while the picture updates. Leave the output window open and unminimized.\n\n## Features\n\n- Switch between looks as you speak and move on camera.\n- Let Twitch viewers trigger a timed look from a set you choose. The real camera returns by default when the effect ends.\n- Use the same account, saved looks and credits as the web Studio.\n\n## Where it fits\n\nThe Mac app is useful for a presenter who changes characters during a show and wants a clean picture in an existing OBS scene. OBS still handles the scene layout and broadcast. For a simple setup, add the microphone as a separate audio source and make a test recording before going live.\n\n## Privacy and requirements\n\nLiveGen offers separate downloads for Apple silicon and Intel Macs. Version 0.2.5 is a beta without an Apple developer signature. Check the installation notes before downloading. You need an account, an internet connection and camera access. OBS needs macOS screen recording permission to capture the window.\n\nAccording to LiveGen’s privacy policy, the live camera feed is sent to a model provider for processing. Use images you have permission to animate.\n\n## Pricing\n\nOngoing live video effects use credits. A $6.90 pass, available once per account, includes 300 credits. That covers five minutes in Fast mode or two and a half minutes in HD. Monthly subscriptions start at $30 for 7,200 credits. Separate credit packs are also available.",
+  "pricingType": "paid",
+  "billingType": "subscription",
+  "pricingDetails": "Monthly plans start at $30. An optional $6.90 pass includes 300 credits once per account.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "ai"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://livegen.ai/brand/v3/livegen-app-icon-512.png",
+      "altText": "LiveGen app icon"
+    },
+    "preview": {
+      "sourceUrl": "https://livegen.ai/assets/blog/livegen-streamer-mode-obs-steps.webp",
+      "altText": "LiveGen Streamer Mode with chat triggers beside the three steps for setting up OBS output"
+    },
+    "screenshots": []
+  }
+}
