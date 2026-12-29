@@ -1,0 +1,68 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "ShowShark Studio",
+  "slug": "showshark-studio",
+  "websiteUrl": "https://showshark.app/studio/?ref=macify&utm_source=macify&utm_medium=directory",
+  "tagline": "Organize and play your video library on macOS, tvOS, and iPadOS.",
+  "description": "Finding and playing videos from a large library can take up a lot of a video professional's day. ShowShark Studio organizes and plays your video library on macOS, tvOS, and iPadOS.\n\nDeveloped by ACGAO.\n\n## Pricing\n\n$499 one-time.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "$499 one-time.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "media-players",
+    "video-editing"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://showshark.app/assets/app-icon.png",
+      "altText": "ShowShark application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://showshark.app/images/product-tour/server/server-library.png",
+      "altText": "ShowShark Server Library screen on Mac with media totals and scan status."
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://showshark.app/images/product-tour/client/client-search-files.jpg",
+        "altText": "ShowShark Player file search with technical filters and media details."
+      }
+    ]
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
