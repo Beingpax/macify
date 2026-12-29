@@ -1,0 +1,34 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "ByteByson",
+  "slug": "bytebyson",
+  "websiteUrl": "https://bytebyson.acgao.com/?ref=macify&utm_source=macify&utm_medium=directory",
+  "tagline": "Browse your server and resume SFTP and FTPS transfers on your Mac.",
+  "description": "Keeping track of large file uploads and downloads can be a hassle. ByteByson lets you browse your server, queue SFTP and FTPS transfers, and resume them on your Mac.\n\nDeveloped by ACGAO.\n\n## Pricing\n\n$8 one-time; 30-day trial.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "$8 one-time; 30-day trial.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "file-transfer",
+    "developer-tools"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://bytebyson.acgao.com/media/bytebyson-icon.png",
+      "altText": "ByteByson application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://bytebyson.acgao.com/media/browser-and-transfers.png",
+      "altText": "ByteByson shows remote files on the left and the transfer queue on the right, including active, reconnecting, and paused downloads."
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://bytebyson.acgao.com/media/connection.png",
+        "altText": "ByteByson connection settings with SFTP, SSH private-key authentication, a starting folder, and a transfer limit."
+      }
+    ]
+  }
+}
