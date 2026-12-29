@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "CoreView",
+  "slug": "coreview",
+  "websiteUrl": "https://coreview.acgao.com/?ref=macify&utm_source=macify&utm_medium=directory",
+  "tagline": "Check your IP cameras from your Mac menu bar with one click.",
+  "description": "Heard something outside? CoreView puts your IP cameras in your Mac menu bar, so one click lets you check them without opening a separate app.\n\nDeveloped by ACGAO.\n\n## Pricing\n\nHome: $15 one-time.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "Home: $15 one-time.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "menu-bar-utilities",
+    "security"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://coreview.acgao.com/assets/app-icon.png",
+      "altText": "CoreView application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://coreview.acgao.com/media/live.webp",
+      "altText": "CoreView camera wall with simultaneous views of entrances, rooms, and outdoor areas."
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://coreview.acgao.com/media/library.webp",
+        "altText": "CoreView library showing camera groups and their available views."
+      },
+      {
+        "sourceUrl": "https://coreview.acgao.com/media/detail.webp",
+        "altText": "A single camera view in CoreView showing a front entrance."
+      }
+    ]
+  }
+}
