@@ -1,0 +1,38 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "name": "FrameFerret",
+  "slug": "frameferret",
+  "websiteUrl": "https://frameferret.acgao.com/?ref=macify&utm_source=macify&utm_medium=directory",
+  "tagline": "Import photos and videos from compatible Sony cameras to your Mac over Wi-Fi.",
+  "description": "Moving photos off a camera card takes extra steps. FrameFerret imports photos and videos from compatible Sony cameras to your Mac over Wi-Fi.\n\nDeveloped by ACGAO.\n\n## Pricing\n\n$12 one-time; 30-day trial.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "$12 one-time; 30-day trial.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "menu-bar-utilities",
+    "file-transfer"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://frameferret.acgao.com/assets/app-icon.png",
+      "altText": "FrameFerret application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://frameferret.acgao.com/images/choose-days.png",
+      "altText": "FrameFerret lets you import everything, start from a date, or choose individual days from a Sony camera."
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://frameferret.acgao.com/images/destination-photos.png",
+        "altText": "FrameFerret destination settings show Apple Photos selected, with a folder as the other option."
+      },
+      {
+        "sourceUrl": "https://frameferret.acgao.com/images/sync-progress.png",
+        "altText": "An import from Sony α6700 to Apple Photos shows the current RAW file, completed items, skipped items, and transferred data."
+      }
+    ]
+  }
+}
