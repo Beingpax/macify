@@ -1,0 +1,52 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Kompleet",
+  "slug": "kompleet",
+  "websiteUrl": "https://turbograffix.com/labs/kompleet/",
+  "tagline": "Your calendar, reminders, notes, mail, messages, saved links and documents in one window.",
+  "description": "Kompleet is a native Mac app that shows what is in the apps you already use, together in one window. Nothing moves: each thing stays in the app it lives in.\n\n## Features\n\n- Stream: notes, stickies, messages, voice memos and documents as they change, newest first.\n- Today: the schedule, what's due and what you did, on one page, with a week view.\n- People: plans, messages, mail, calls and notes that involve one person.\n- Projects: group a note, an event, a reminder, a file and a link without moving them.\n- Inbox: messages, mail and calls in one list. Reply opens in Mail or Messages, so you send it yourself.\n- Saves: Safari Reading List, tab groups and bookmarks, with Chrome and Firefox bookmarks next to them.\n- Quick hide covers the window with an ordinary browser page, and Touch ID can lock the app.\n\n## Where it fits\n\nKompleet is for people whose days are spread across Apple's own apps. It also reads Chrome, Firefox, Edge, Office files, Google Drive, OneDrive and Dropbox. It works alongside those apps and does not replace them.\n\nAn AI agent you already use can connect to it, search and add within the switches you set. What the agent reads goes to the company that runs it.\n\n## Privacy and requirements\n\nThere is no account. The developer says your things never reach its servers, the index on your Mac is encrypted, and optional sync uses your own iCloud. Each app is off until you turn it on.\n\nKompleet requires macOS 26 or later. A separate iPhone app is on the App Store and needs iOS 26 or later.\n\n## Pricing\n\nEvery plan starts with a free month and no card. After that it is $5 a month, $40 a year or $100 once. Without a plan Kompleet stops showing your things; nothing is deleted.",
+  "pricingType": "paid",
+  "billingType": "subscription",
+  "pricingDetails": "Free for a month, no card. Then $5 a month, $40 a year or $100 once.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "productivity"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://turbograffix.com/labs/kompleet/img/icon.png",
+      "altText": "Kompleet application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://turbograffix.com/labs/kompleet/img/stream.webp",
+      "altText": "Kompleet's Stream view with notes, messages, reminders and documents as cards, and one note open beside them"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://turbograffix.com/labs/kompleet/img/today.webp",
+        "altText": "The Today view in Kompleet"
+      },
+      {
+        "sourceUrl": "https://turbograffix.com/labs/kompleet/img/person.webp",
+        "altText": "The People view in Kompleet, showing everything with one person"
+      },
+      {
+        "sourceUrl": "https://turbograffix.com/labs/kompleet/img/project.webp",
+        "altText": "A project in Kompleet"
+      },
+      {
+        "sourceUrl": "https://turbograffix.com/labs/kompleet/img/inbox.webp",
+        "altText": "The Inbox view in Kompleet, with messages, mail and calls in one list"
+      },
+      {
+        "sourceUrl": "https://turbograffix.com/labs/kompleet/img/saves.webp",
+        "altText": "The Saves view in Kompleet, with saved links"
+      }
+    ]
+  }
+}
