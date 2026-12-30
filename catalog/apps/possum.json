@@ -1,0 +1,41 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Possum",
+  "slug": "possum",
+  "websiteUrl": "https://possum.ashsoft.us/",
+  "tagline": "Make every screen look asleep while the Mac stays awake, so builds, downloads and agents keep running.",
+  "description": "Possum is a fake screensaver for macOS. It covers every display with black (or a dimmed wallpaper) and keeps the Mac from going to sleep underneath, so long builds, downloads and AI coding agents keep running while you step away. Move the mouse or press a key and a PIN pad appears on the main screen.\n\nIt lives in the menu bar. Cover Screen fades all displays to black over two seconds, Cover Later starts the cover after 1 to 60 minutes, and a weekly schedule can cover the screen on its own at a set time. It was called Just Black Screen until version 1.2.0.\n\n## Features\n\n- Covers all displays at once, with a 2-second fade, and keeps the Mac awake while covered (Keep Mac Awake, on by default).\n- 4-digit PIN to uncover, typed on the keyboard or the on-screen keypad. The screen goes black again after 15 seconds without input or on Esc.\n- Cover Later timers (1, 3, 5, 10 or 30 minutes, or 1 hour) and a weekly schedule by day and time.\n- Black, Wallpaper or Image background, dimmed from 10% to 40%.\n- While covered, it hides the Dock, the menu bar and notification banners, and blocks Cmd+Tab, Cmd+Q and Force Quit.\n- Open at Login, and an update check once a day that installs only when you choose.\n\n## Where it fits\n\nPossum suits people who leave the Mac working in a shared space and want the screen to look off without the Mac sleeping. Compared with the macOS lock screen, it keeps the session and the Mac awake with the display covered. It is not a real lock: holding the power button or killing the process over SSH removes the cover, so the developer recommends the macOS lock screen when you need security. Closing the lid still puts the Mac to sleep, and notification sounds still play.\n\n## Privacy and requirements\n\nRequires macOS 13 or later. Universal build for Apple silicon and Intel, signed and notarized. According to the developer's privacy policy, the app collects no analytics, crash reports or usage data. It contacts Polar only to activate and check a license key, and the website once a day to check for updates. The PIN and settings stay on the Mac.\n\n## Pricing\n\nOne-time purchase of $4.99 through Polar, after a 7-day free trial. No subscription. A license can be moved to another Mac by deactivating it.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "$4.99 one-time purchase after a 7-day free trial. No subscription.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "menu-bar-utilities",
+    "productivity"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://possum.ashsoft.us/icon.png",
+      "altText": "Possum application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://possum.ashsoft.us/pin-screen.png",
+      "altText": "Possum PIN pad on a covered Mac screen"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://possum.ashsoft.us/media/possum-cover.png",
+        "altText": "Possum covering the screen while the Mac stays awake"
+      },
+      {
+        "sourceUrl": "https://possum.ashsoft.us/media/possum-settings.png",
+        "altText": "Possum settings with Keep Mac Awake and background options"
+      }
+    ]
+  }
+}
