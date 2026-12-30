@@ -1,0 +1,32 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Mihaly",
+  "slug": "mihaly",
+  "websiteUrl": "https://mihaly.app/",
+  "tagline": "Plan tasks around your meetings and review what got done",
+  "description": "A report still needs time on a Tuesday with three meetings. In Mihaly, a day planner for Mac, users can drag it between Apple Calendar or Google Calendar events, or auto-schedule it into the next free slot.\n\n## Features\n\n- Morning plan, evening shutdown and weekly review\n- Focus timer with original music\n- Optional Claude Code or Codex connection on the user's own subscription\n\n## Where it fits\n\nMade for people who plan from one Mac. Mihaly is Mac-only, with no mobile app.\n\n## Privacy and requirements\n\nThe developer says tasks and plans are stored locally and no account is required. Optional Google Calendar support gets events directly from Google. Mihaly requires macOS 14 or later and runs on Apple silicon and Intel Macs.\n\n## Pricing\n\nEverything in Mihaly is free today. Paid plans are not open yet.",
+  "pricingType": "free",
+  "billingType": null,
+  "pricingDetails": "Free to download and use now, with no account. Paid plans are not open yet.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "productivity",
+    "task-management"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://mihaly.app/icon-512.png",
+      "altText": "Mihaly app icon"
+    },
+    "preview": {
+      "sourceUrl": "https://mihaly.app/shots/today-light-2000.webp",
+      "altText": "Mihaly Today view with tasks beside scheduled calendar blocks"
+    },
+    "screenshots": []
+  }
+}
