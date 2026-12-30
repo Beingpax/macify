@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Text Capture",
+  "slug": "text-capture",
+  "websiteUrl": "https://www.textcapture.app/",
+  "tagline": "Copy text from a video, image or scanned PDF straight to your Mac’s clipboard.",
+  "description": "Text Capture is a Mac menu bar app for copying words you can see but can’t select. Pause a video, press Shift-Command-2 and drag over a line on the screen. Paste the recognized text into your notes.\n\n## Features\n\n- Turn off Keep Line Breaks to join a sentence that wraps across several lines in a scanned PDF.\n- Turn it back on when copying a list with one item per line.\n- Use Additive Clipboard to collect several selections and paste them together.\n\n## Where it fits\n\nFor a screenshot already open in Preview, try Apple’s Live Text first. Text Capture’s shortcut is useful when you often copy from different apps and want to skip saving and reopening screenshots. Check names and numbers against the original, since OCR can misread them.\n\n## Privacy and requirements\n\nVowel Studio says recognition runs on the Mac. The app needs Screen Recording permission and internet access for activation and periodic license checks. It supports Intel and Apple silicon Macs running macOS 14 or later.\n\n## Pricing\n\nPay once for one Mac ($3.99) or up to three Macs ($4.99). Both licenses include lifetime updates.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "$3.99 for one Mac or $4.99 for up to three Macs, paid once with lifetime updates included.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "ocr-text-capture",
+    "text-utilities"
+  ],
+  "relatedAppSlugs": [
+    "textsniper",
+    "shottr"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://statics.macbase.app/apps/cmy6r2dtg0001g54lqzer69q5/icon-c134e51bb941.webp",
+      "altText": "Text Capture app icon"
+    },
+    "preview": {
+      "sourceUrl": "https://statics.macbase.app/apps/cmy6r2dtg0001g54lqzer69q5/screenshot-375a195622f2.webp",
+      "altText": "Text Capture’s menu open in the Mac menu bar"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://statics.macbase.app/apps/cmy6r2dtg0001g54lqzer69q5/screenshot-e8887ab383ce.webp",
+        "altText": "Selecting a word in an image on the Mac screen"
+      },
+      {
+        "sourceUrl": "https://statics.macbase.app/apps/cmy6r2dtg0001g54lqzer69q5/screenshot-aeddedf15986.webp",
+        "altText": "The selected words pasted together as a list"
+      }
+    ]
+  }
+}
