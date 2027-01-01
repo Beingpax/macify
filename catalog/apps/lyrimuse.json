@@ -1,0 +1,44 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Lyrimuse",
+  "slug": "lyrimuse",
+  "websiteUrl": "https://yudaotor.github.io/lyrimuse/",
+  "tagline": "Word-synced lyrics for Apple Music, Spotify and 28 more players, shown on the desktop, in the menu bar, under the notch or on the Touch Bar.",
+  "description": "Lyrimuse is a free and open source lyrics app for the Mac.\n\n## Features\n\n- Works with 30 players, including Apple Music and Spotify\n- Lyrics on the desktop, in the menu bar, under the notch and on the Touch Bar\n- Word-by-word lyrics\n- Translation and romanization\n- Scrobbling to Last.fm and ListenBrainz\n\n## Requirements\n\nIt needs macOS 14 or later. It is not notarized by Apple, so after a manual download you have to allow the first launch in System Settings.\n\n## Pricing\n\nFree and open source (GPL-3.0).\n\n## Privacy\n\nPrivacy policy: https://yudaotor.github.io/lyrimuse/privacy/",
+  "pricingType": "free",
+  "billingType": null,
+  "pricingDetails": "Free and open source (GPL-3.0).",
+  "sourceType": "open_source",
+  "youtubeUrl": null,
+  "categories": [
+    "menu-bar-utilities",
+    "notch-utilities",
+    "media-players"
+  ],
+  "relatedAppSlugs": [
+    "tuneful"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://raw.githubusercontent.com/Yudaotor/lyrimuse/main/docs/images/app-icon.png",
+      "altText": "Lyrimuse application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://raw.githubusercontent.com/Yudaotor/lyrimuse/main/docs/images/hero-surfaces.jpg",
+      "altText": "Lyrimuse showing the same lyrics in a window, under the notch, in the menu bar, on the desktop and on the Touch Bar"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/Yudaotor/lyrimuse/main/docs/images/app-settings-notch.png",
+        "altText": "Lyrimuse settings with a live preview of the notch lyrics"
+      },
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/Yudaotor/lyrimuse/main/docs/images/hero-customize.jpg",
+        "altText": "Lyrimuse settings for floating lyrics, notch lyrics, players and the Touch Bar"
+      }
+    ]
+  }
+}
