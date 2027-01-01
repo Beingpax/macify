@@ -1,0 +1,40 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Cengal",
+  "slug": "cengal",
+  "websiteUrl": "https://cengal.app/",
+  "tagline": "Browse, query and edit Google Cloud Firestore data in a native Mac app, with changes reviewed before they apply.",
+  "description": "Cengal is a native macOS workspace for Google Cloud Firestore. It shows collections as tables, displays each value with its Firestore type, and holds edits as local drafts until you review and apply them.\n\n## Features\n\n- Browse collections as document tables, choose columns, sort loaded rows and filter the documents on screen.\n- Inspect values as typed fields or Extended JSON, including integers and timestamps.\n- Create, edit and delete through local drafts, then review the target and pending changes before applying them.\n- Build and run read-only queries with the native query builder.\n- Open collections in tabs and jump to a project, collection or document with Command-K.\n- Import and export JSON or CSV, and connect to a local Firestore Emulator.\n- Try the included local demo without a cloud account.\n\n## Where it fits\n\nCengal suits developers who work with Firestore data and want a Mac app alongside the Firebase console. It focuses on Firestore, not on the rest of Firebase. Side-by-side collections, unlimited-row import and export, sums and averages, and multi-document field updates require Pro.\n\n## Privacy and requirements\n\nRequires macOS 27 or later. Connecting to your own data requires an authorised Google account or service account, subject to the applicable plan, and your Google permissions still control access. The developer states that Firestore document contents travel directly between the app and Google's APIs, and that imported service-account private keys are stored in the Keychain. Cengal is not affiliated with Google.\n\n## Pricing\n\nCengal is free to download. The free plan includes core browsing, read-only queries, staged document editing and basic JSON and CSV import and export. Cengal Pro is an optional subscription, monthly or annual, that renews until canceled.",
+  "pricingType": "freemium",
+  "billingType": "subscription",
+  "pricingDetails": "Free plan; optional Pro subscription, monthly or annual.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "developer-tools"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/74/62/507462aa-6f39-77e5-48d6-45836ae87e2c/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png",
+      "altText": "Cengal application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/91/ad/41/91ad41a4-b3ea-0ed4-f5c1-ce45befc3a80/01-no-device.png/2560x1600bb.jpg",
+      "altText": "Cengal showing a Firestore collection as a table, using demo data"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/af/19/b4/af19b48f-e845-c0d4-c94f-0aa7875fb936/02-no-device.png/2560x1600bb.jpg",
+        "altText": "Cengal inspector showing typed document fields, using demo data"
+      },
+      {
+        "sourceUrl": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/17/28/35/17283548-ba7e-b468-b013-c686e5f950e4/03-no-device.png/2560x1600bb.jpg",
+        "altText": "Cengal inspector showing a document as Extended JSON, using demo data"
+      }
+    ]
+  }
+}
