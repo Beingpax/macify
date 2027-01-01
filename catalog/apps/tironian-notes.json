@@ -1,0 +1,35 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Tironian Notes",
+  "slug": "tironian-notes",
+  "websiteUrl": "https://tironian.sheremetov.com/",
+  "tagline": "Record both sides of a call and transcribe it on your Mac, without a meeting bot.",
+  "description": "Tironian Notes is a free Mac meeting recorder that saves your microphone and the audio your Mac plays in one file, then turns finished recordings into timestamped transcripts on the Mac. No bot joins the call.\n\nRecordings sit beside their transcripts, and clicking a timestamp plays that part of the conversation. Transcription starts after recording stops, either by hand or automatically, so there is no live transcript during a call.\n\n## Features\n\n- Record the microphone, system audio, or both, and adjust the balance between the two sides before recording.\n- Transcribe locally with Whisper or Parakeet models, downloaded during setup.\n- Separate speakers, name them, and match voices to saved speaker names in later recordings.\n- Get a recording prompt when Zoom, Teams, or another supported app starts using the microphone, or start from calendar events with meeting links.\n- Run optional AI tasks for summaries or action items from a prompt you write, using a cloud provider or a local Ollama model.\n- Hold a shortcut you choose to dictate text at the cursor.\n\n## Where it fits\n\nTironian Notes fits people who want a private record of calls on their own Mac and plain files they can keep. It is a narrower tool than a hosted meeting assistant: the site describes no team workspace or sharing, and the recording list searches names and calendar details rather than transcript text.\n\nSpeaker matching can leave a voice unmatched. Tell participants and get any permission required before recording a call.\n\n## Privacy and requirements\n\nThe developer says recording, transcription, and speaker matching run on the Mac and that audio stays there. A cloud AI task sends transcript text to the provider you choose; summaries made with a local Ollama model stay on the Mac. Audio is saved as .m4a, transcripts as .txt, and task results as .md in a folder you pick.\n\nIt requires a Mac with Apple silicon and macOS 14.2 or later. Dictation needs Accessibility permission to type into other apps. There is no account to create, but the website sends the download link by email, so an email address is needed to get the app.\n\n## Pricing\n\nTironian Notes is free. A cloud AI provider may bill you separately for summaries on your own account.",
+  "pricingType": "free",
+  "billingType": null,
+  "pricingDetails": "Free; optional cloud AI providers may charge separately.",
+  "sourceType": "closed_source",
+  "youtubeUrl": null,
+  "categories": [
+    "transcription",
+    "notes-writing"
+  ],
+  "relatedAppSlugs": [
+    "anarlog",
+    "macwhisper"
+  ],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://tironian.sheremetov.com/256.png",
+      "altText": "Tironian Notes application icon"
+    },
+    "preview": {
+      "sourceUrl": "https://tironian.sheremetov.com/share.jpg",
+      "altText": "Tironian Notes preview image"
+    },
+    "screenshots": []
+  }
+}
