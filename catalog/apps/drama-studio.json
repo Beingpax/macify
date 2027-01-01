@@ -1,0 +1,45 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Drama Studio",
+  "slug": "drama-studio",
+  "websiteUrl": "https://github.com/maralski/drama-studio",
+  "tagline": "Turn scripts into multi-speaker narration on an Apple silicon Mac.",
+  "description": "Drama Studio turns a script into audio on a Mac. A writer can assign a different voice to each character, listen to a scene and redo a single line while keeping the rest of the performance.\n\n## Features\n\n- Describe a voice in words and use it throughout a script.\n- Compare takes and use on-device speech recognition to check the spoken words against the text.\n- Narrate documents by section and export audio as WAV or M4A.\n- Run the speech engine from a Swift app, a local HTTP client or an MCP client.\n\n## Where it fits\n\nWriters can audition dialogue before recording a scene. A presenter can revise a section of a narration when a slide changes. The smaller Ming engine downloads 3 GB. Drama 3 gives more control over delivery, with a 43 GB download.\n\n## Privacy and requirements\n\nThe developer specifies macOS 26 or later on Apple silicon. Speech generation runs on the Mac after model setup. Sharing usage information is optional and off by default. For Drama 3 the developer recommends at least 64 GB of unified memory and about 49 GB of free disk space. The published tests used a 128 GB M3 Max.\n\n## Pricing\n\nThe app is free and the code is licensed under Apache 2.0. Ming weights use the MIT license. The optional Drama 3 weights have separate Fish Audio Community License terms.",
+  "pricingType": "free",
+  "billingType": null,
+  "pricingDetails": "Free app with no subscription. The optional Drama 3 model has separate license terms.",
+  "sourceType": "open_source",
+  "youtubeUrl": null,
+  "categories": [
+    "ai",
+    "developer-tools"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://raw.githubusercontent.com/maralski/drama-studio/main/docs/screenshots/menu-bar-icon.png",
+      "altText": "Drama Studio menu bar waveform and microphone icon"
+    },
+    "preview": {
+      "sourceUrl": "https://raw.githubusercontent.com/maralski/drama-studio/main/docs/screenshots/app.png",
+      "altText": "Drama Studio editing a multi-speaker script"
+    },
+    "screenshots": [
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/maralski/drama-studio/main/docs/screenshots/document-sections.png",
+        "altText": "Document narration divided into sections"
+      },
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/maralski/drama-studio/main/docs/screenshots/design-voice-sheet.png",
+        "altText": "Designing a voice from a text description"
+      },
+      {
+        "sourceUrl": "https://raw.githubusercontent.com/maralski/drama-studio/main/docs/screenshots/takes-strip.png",
+        "altText": "A selection of voice takes"
+      }
+    ]
+  }
+}
