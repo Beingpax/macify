@@ -1,0 +1,31 @@
+{
+  "$schema": "../schema/application.schema.json",
+  "schemaVersion": 1,
+  "isFeatured": false,
+  "isEditorsPick": false,
+  "name": "Lumivid",
+  "slug": "lumivid",
+  "websiteUrl": "https://www.lumivid.jp/en/",
+  "tagline": "Use a past edit to guide the pacing and captions of your next video.",
+  "description": "Lumivid is a desktop video editor for people who make recurring videos, such as a series of product reviews. Give it an earlier episode as a reference, add new footage and describe what to keep. You can ask for a shorter cut in chat, then adjust the timing or position of a caption by hand.\n\nIn the developer’s phone review demo, a 3-minute 37-second recording in Mandarin becomes a 53-second edit. As the reviewer describes scrolling, the edit adds labels for 120 Hz and 60 Hz in sequence. That run took 47 minutes. Processing time and results vary with the footage and model.\n\nYou supply the AI through Claude Code, Codex, your own API key or a local model such as Ollama. The developer says projects and media stay on your computer. If you use cloud AI, the content needed for processing goes directly to your chosen provider.\n\nThe Mac version requires Apple silicon, macOS 14 or later, at least 8 GB of memory and about 20 GB of free space. Download the app from your account after purchase. Activation requires internet access. The app can work offline for up to seven days after a successful license check if you use a local model.\n\nA one-time US$130 purchase covers Mac and Windows on up to three computers. AI subscriptions and API usage are billed separately by the provider.",
+  "pricingType": "paid",
+  "billingType": "one_time",
+  "pricingDetails": "US$130 including tax for up to three computers. AI subscriptions and API usage cost extra. Local models are supported.",
+  "sourceType": "closed_source",
+  "youtubeUrl": "https://www.youtube.com/watch?v=CFSXe_Rve8U",
+  "categories": [
+    "video-editing"
+  ],
+  "relatedAppSlugs": [],
+  "media": {
+    "icon": {
+      "sourceUrl": "https://www.lumivid.jp/app-icon.webp",
+      "altText": "Lumivid app icon with an orange fox in a purple scarf"
+    },
+    "preview": {
+      "sourceUrl": "https://www.lumivid.jp/og/en.jpg",
+      "altText": "Lumivid artwork with a dog running on a beach above an illustrated editing timeline"
+    },
+    "screenshots": []
+  }
+}
